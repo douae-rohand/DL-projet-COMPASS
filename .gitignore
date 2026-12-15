@@ -1,0 +1,28 @@
+# Données (non versionnées)
+data/aa_dataset-tickets-multi-lang-5-2-50-version.csv
+
+# Documents de travail (non versionnés)
+TicketSense_description_et_repartition.md
+
+# Environnements Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Modèles et artefacts
+*.pt
+*.pth
+*.bin
+models/
+
+# IDE / OS
+.vscode/
+.idea/
+.screenshots/
+.DS_Store
+Thumbs.db
