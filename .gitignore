@@ -2,7 +2,7 @@
 data/aa_dataset-tickets-multi-lang-5-2-50-version.csv
 
 # Documents de travail (non versionnés)
-TicketSense_description_et_repartition.md
+COMPASS_description_et_repartition.md
 
 # Environnements Python
 .venv/

@@ -1,12 +1,12 @@
-# TicketSense — Classification et orientation automatique des tickets de support
+# COMPASS — Classification et orientation automatique des tickets de support
 
-**TicketSense** est un mini-projet de NLP (traitement automatique du langage naturel) qui analyse
+**COMPASS** est un mini-projet de NLP (traitement automatique du langage naturel) qui analyse
 automatiquement le contenu des tickets de support afin d'aider à leur traitement et à leur
 orientation.
 
 Lorsqu'un ticket est soumis, il faut comprendre le problème, identifier le service compétent et
 estimer sa priorité. Cette classification manuelle prend du temps et peut entraîner des erreurs
-d'orientation. TicketSense étudie des modèles capables de prédire ces informations à partir du
+d'orientation. COMPASS étudie des modèles capables de prédire ces informations à partir du
 texte du ticket.
 
 ## Problématique

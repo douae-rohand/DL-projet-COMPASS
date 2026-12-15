@@ -1,0 +1,4 @@
+tâche,accuracy,macro_F1
+type,0.859,0.873
+queue,0.534,0.549
+priority,0.619,0.611
