@@ -1,5 +1,6 @@
-# Données (non versionnées)
-data/aa_dataset-tickets-multi-lang-5-2-50-version.csv
+# Données (non versionnées, sauf .gitkeep)
+data/*
+!data/.gitkeep
 
 # Documents de travail (non versionnés)
 COMPASS_description_et_repartition.md
@@ -18,7 +19,8 @@ __pycache__/
 *.pt
 *.pth
 *.bin
-models/
+models/*
+!models/.gitkeep
 
 # IDE / OS
 .vscode/

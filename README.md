@@ -1,13 +1,8 @@
-# COMPASS — Classification et orientation automatique des tickets de support
+# COMPASS - Intelligent Support Ticket Classification and Routing
 
-**COMPASS** est un mini-projet de NLP (traitement automatique du langage naturel) qui analyse
-automatiquement le contenu des tickets de support afin d'aider à leur traitement et à leur
-orientation.
+**COMPASS** est un mini-projet de NLP (traitement automatique du langage naturel) qui analyse automatiquement le contenu des tickets de support afin d'aider à leur traitement et à leur orientation.
 
-Lorsqu'un ticket est soumis, il faut comprendre le problème, identifier le service compétent et
-estimer sa priorité. Cette classification manuelle prend du temps et peut entraîner des erreurs
-d'orientation. COMPASS étudie des modèles capables de prédire ces informations à partir du
-texte du ticket.
+Lorsqu'un ticket est soumis, il faut comprendre le problème, identifier le service compétent et estimer sa priorité. Cette classification manuelle prend du temps et peut entraîner des erreurs d'orientation. COMPASS étudie des modèles capables de prédire ces informations à partir du texte du ticket.
 
 ## Problématique
 
@@ -25,8 +20,23 @@ Les trois tâches prennent en entrée le sujet et la description du ticket (`sub
 | **Department Routing** | département/file de support destinataire | `queue` |
 | **Priority Classification** | niveau de priorité | `priority` |
 
-La tâche de **Sentiment Analysis n'est pas retenue**, car le dataset utilisé ne fournit pas de
-sentiment annoté.
+### Tâche 1 - Ticket Type Classification
+
+- **Entrée :** `subject` + `body`.
+- **Sortie :** `type` (4 classes) : Incident, Request, Problem, Change.
+- **Objectif :** identifier la nature de la demande.
+
+### Tâche 2 - Department Routing
+
+- **Entrée :** `subject` + `body`.
+- **Sortie :** `queue` (10 classes) : Technical Support, Product Support, Customer Service, IT Support, Billing and Payments, Returns and Exchanges, Service Outages and Maintenance, Sales and Pre-Sales, Human Resources, General Inquiry.
+- **Objectif :** orienter le ticket vers l'équipe appropriée.
+
+### Tâche 3 - Priority Classification
+
+- **Entrée :** `subject` + `body`.
+- **Sortie :** `priority` (3 classes) : low, medium, high.
+- **Objectif :** identifier les tickets prioritaires.
 
 ## Dataset
 
@@ -37,42 +47,12 @@ sentiment annoté.
 - **Taille annoncée :** environ 28 587 tickets, langues anglais et allemand.
 - **Champs utiles :** `subject`, `body`, `type`, `queue`, `priority`, `language`.
 - **Source :** https://www.kaggle.com/datasets/tobiasbueck/multilingual-customer-support-tickets
-
-Le projet pourra se limiter aux tickets en anglais pour réduire la variabilité linguistique.
-
-> **Limite connue :** ce dataset est présenté dans des travaux secondaires comme
-> généré/synthétique plutôt que comme un historique réel de tickets. Il reste exploitable pour une
-> expérimentation académique, mais cela limite la généralisation des résultats à un vrai service
-> client.
-
-## Approches envisagées
-
-- **Baseline Machine Learning :** TF-IDF + Logistic Regression, entraînée séparément pour chacune
-  des trois tâches.
-- **Deep Learning :** DistilBERT fine-tuné avec PyTorch. Une piste multi-tâches (un encodeur
-  partagé + trois têtes de classification) sera étudiée et comparée à des modèles séparés.
-
-**Bibliothèques envisagées :** Python, Pandas, NumPy, Scikit-learn, PyTorch, Hugging Face
-Transformers, Matplotlib/Seaborn.
-
-## Évaluation
-
-Les modèles seront comparés sur les mêmes partitions, tâche par tâche, avec les métriques suivantes :
-
-- Accuracy, Precision, Recall ;
-- **Macro-F1** (important si les classes sont déséquilibrées) ;
-- matrices de confusion.
-
-## Démonstration envisagée
-
-Une petite application **Streamlit** permettra de saisir un ticket, lancer l'analyse, puis
-visualiser le type, la file/département et la priorité prédits. Il s'agit d'une démonstration des
-modèles, pas d'un système complet de gestion de tickets.
+- **Licence :** CC BY 4.0 (attribution obligatoire).
+- **Périmètre :** tickets en anglais, afin de réduire la variabilité linguistique.
 
 ## Télécharger le dataset
 
-Le fichier de données n'est **pas** versionné dans ce dépôt (voir `.gitignore`). Pour le
-télécharger :
+Le fichier de données n'est **pas** versionné dans ce dépôt (voir `.gitignore`). Pour le télécharger :
 
 1. Se rendre sur la page Kaggle du dataset :
    https://www.kaggle.com/datasets/tobiasbueck/multilingual-customer-support-tickets
@@ -94,10 +74,54 @@ Le chemin attendu est donc `data/aa_dataset-tickets-multi-lang-5-2-50-version.cs
 > kaggle datasets download -d tobiasbueck/multilingual-customer-support-tickets -p data
 > ```
 
-## Règles de travail
+## Approches envisagées
 
-- Ne pas entraîner de modèle avant d'avoir validé la qualité des données et le protocole de
-  séparation.
-- Ne jamais utiliser `answer` comme entrée du modèle.
-- Ne pas présenter les labels de priorité comme une vérité métier universelle.
-- Ne pas annoncer de résultats avant d'avoir effectué les expériences.
+- **Baseline Machine Learning :** TF-IDF + Logistic Regression, entraînée séparément pour chacune
+  des trois tâches.
+- **Deep Learning :** DistilBERT fine-tuné avec PyTorch.
+
+**Bibliothèques envisagées :** Python, Pandas, NumPy, Scikit-learn, PyTorch, Hugging Face Transformers, Matplotlib/Seaborn.
+
+## Évaluation
+
+Les modèles seront comparés sur les mêmes partitions, tâche par tâche, avec les métriques suivantes :
+
+- Accuracy, Precision, Recall ;
+- **Macro-F1** (important si les classes sont déséquilibrées) ;
+- matrices de confusion.
+
+## Démonstration envisagée
+
+Une petite application **Streamlit** permettra de saisir un ticket, lancer l'analyse, puis visualiser le type, la file/département et la priorité prédits. Il s'agit d'une démonstration des modèles, pas d'un système complet de gestion de tickets.
+
+## Structure du dépôt
+
+```
+COMPASS/
+├── app/         application de démonstration — à compléter
+├── data/         dataset (non versionné, sauf .gitkeep)
+├── docs/         documentation (formats.md)
+├── models/       modèles entraînés (non versionnés, sauf .gitkeep)
+├── notebooks/    notebooks d'exploration (01_audit_dataset, 01_choix_dataset)
+├── results/      résultats d'évaluation
+├── src/          code source — à compléter
+├── README.md
+└── .gitignore
+```
+
+## Installation et lancement
+
+- **Dépendances :** Les notebooks utilisent `pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn` et `huggingface_hub`.
+
+  ```bash
+  pip install -r requirements.txt
+  ```
+- **Lancement (ce qui fonctionne aujourd'hui) :** placer le CSV dans `data/`, puis exécuter les
+  notebooks de `notebooks/` dans l'ordre.
+- Les pipelines d'entraînement et l'application de démonstration ne sont pas encore réalisés — à compléter.
+
+## Équipe
+
+- Douae Rohand
+- Moeniss Douae
+- Ameziane Oumaima
