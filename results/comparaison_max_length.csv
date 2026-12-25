@@ -1,0 +1,6 @@
+max_length,Tickets complets (n),Couverture (%),Tickets tronqués (n),Tronqués (%),Tokens perdus moy. (global),Tokens perdus moy. (si tronqué),Tokens perdus max,Tokens conservés (%),Coût attention relatif (vs 128)
+128,16031,98.12,307,1.88,0.28,14.71,105,99.62,1.0
+192,16329,99.94,9,0.06,0.01,22.11,41,99.98,2.25
+256,16338,100.0,0,0.0,0.0,0.0,0,100.0,4.0
+384,16338,100.0,0,0.0,0.0,0.0,0,100.0,9.0
+512,16338,100.0,0,0.0,0.0,0.0,0,100.0,16.0

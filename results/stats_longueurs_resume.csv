@@ -1,0 +1,5 @@
+Mesure,Mots,Tokens DistilBERT
+Moyenne,59.0193,73.3268
+Médiane,60.0,75.0
+P95,96.0,120.0
+Pourcentage supérieur à 128,0.2326,1.8791
