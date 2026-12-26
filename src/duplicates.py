@@ -1,6 +1,6 @@
 """Détection des doublons et quasi-doublons des tickets COMPASS.
 
-Membre 3 (Ameziane Oumaima) — Phase 1.
+
 
 Ce module regroupe les fonctions réutilisables de détection de doublons :
 
@@ -12,8 +12,7 @@ Ce module regroupe les fonctions réutilisables de détection de doublons :
 - `overlap` : recouvrement entre deux jeux de données (Kaggle vs Hugging Face).
 
 Le module s'importe sans effet de bord : rien ne s'exécute tant qu'aucune
-fonction n'est appelée. Il est utilisable par `notebooks/01_choix_dataset.ipynb`
-(Membre 1) et par la préparation des données (Phase 2).
+fonction n'est appelée. 
 """
 
 from __future__ import annotations
