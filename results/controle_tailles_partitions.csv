@@ -1,0 +1,4 @@
+,effectif,pourcentage
+train,11436,70.0
+val,2451,15.0
+test,2451,15.0

@@ -1,0 +1,4 @@
+partition,Incident,Request,Problem,Change
+train,40.42,28.55,20.9,10.13
+val,39.78,28.03,21.26,10.93
+test,39.74,29.09,19.83,11.34
