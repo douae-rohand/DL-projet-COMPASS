@@ -118,6 +118,14 @@ COMPASS/
   ```
 - **Lancement (ce qui fonctionne aujourd'hui) :** placer le CSV dans `data/`, puis exécuter les
   notebooks de `notebooks/` dans l'ordre.
+- **Préparation des données (Phase 2) :** générer les partitions train / val / test
+  (nettoyage + découpage groupé sans fuite) :
+
+  ```bash
+  python src/prepare_data.py
+  ```
+
+  Le script écrit `data/train.csv`, `data/val.csv` et `data/test.csv` (non versionnés).
 - Les pipelines d'entraînement et l'application de démonstration ne sont pas encore réalisés - à compléter.
 
 ## Équipe
