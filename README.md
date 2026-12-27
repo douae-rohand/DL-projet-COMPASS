@@ -118,7 +118,7 @@ COMPASS/
   ```
 - **Lancement (ce qui fonctionne aujourd'hui) :** placer le CSV dans `data/`, puis exécuter les
   notebooks de `notebooks/` dans l'ordre.
-- Les pipelines d'entraînement et l'application de démonstration ne sont pas encore réalisés — à compléter.
+- Les pipelines d'entraînement et l'application de démonstration ne sont pas encore réalisés - à compléter.
 
 ## Équipe
 
