@@ -1,4 +1,4 @@
-# iche de proposition de sujet "COMPASS" 
+# Fiche de proposition de sujet "COMPASS" 
 
 ## 1. Intitulé du projet
 
