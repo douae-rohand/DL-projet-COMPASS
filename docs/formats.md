@@ -15,7 +15,7 @@ Fichiers : `data/train.csv`, `data/val.csv`, `data/test.csv` — encodage **UTF-
 
 ## B) Résultats d'évaluation
 
-Un CSV par **modèle** et par **cible**, dans `results/`.
+Un CSV par **modèle** et par **cible**, dans `results/`. Chaque modèle range ses fichiers dans son propre sous-dossier : la baseline ML (`src/baseline.py`) écrit dans `results/baseline/`.
 
 | Colonne | Type | Description |
 |---|---|---|
