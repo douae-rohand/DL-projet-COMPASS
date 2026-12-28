@@ -3,6 +3,7 @@
 numpy==2.4.4
 pandas==3.0.2
 scikit-learn==1.8.0
+joblib==1.5.3
 torch==2.15.0
 transformers==5.27.1
 huggingface_hub==2.6.0
