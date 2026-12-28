@@ -1,0 +1,4 @@
+partition,Technical Support,Product Support,Customer Service,IT Support,Billing and Payments,Returns and Exchanges,Service Outages and Maintenance,Sales and Pre-Sales,Human Resources,General Inquiry
+train,28.99,18.83,14.74,11.89,9.76,5.02,4.06,3.14,2.13,1.44
+val,29.01,18.73,14.81,11.87,9.79,5.02,4.08,3.14,2.12,1.43
+test,29.01,18.81,14.73,11.87,9.75,5.02,4.08,3.14,2.12,1.47

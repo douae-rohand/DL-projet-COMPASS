@@ -1,0 +1,4 @@
+partition,medium,high,low
+train,40.65,38.43,20.92
+val,40.19,39.21,20.6
+test,40.15,40.39,19.46
