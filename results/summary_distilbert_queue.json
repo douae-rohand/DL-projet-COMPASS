@@ -1,0 +1,33 @@
+{
+  "run_name": "distilbert_queue",
+  "task_mode": "single",
+  "target": "queue",
+  "model_name": "distilbert-base-uncased",
+  "max_length": 128,
+  "padding": "dynamic",
+  "class_weight": "none",
+  "epochs_configured": 10,
+  "best_epoch": 9,
+  "batch_size": 16,
+  "lr": 3e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "dropout": 0.2,
+  "patience": 2,
+  "seed": 42,
+  "device": "cuda",
+  "fp16": true,
+  "n_train": 11436,
+  "n_val": 2451,
+  "total_time_s": 516.46,
+  "best_val_metrics": {
+    "accuracy": 0.582619,
+    "precision_macro": 0.61612,
+    "recall_macro": 0.530677,
+    "macro_f1": 0.563074,
+    "weighted_f1": 0.581457,
+    "loss": 2.296586
+  },
+  "checkpoint": "/content/compass/models/distilbert_queue.pt",
+  "val_predictions": "/content/compass/results/val_distilbert_queue.csv"
+}
