@@ -1,0 +1,2452 @@
+id,y_true,y_pred,confidence
+2,Returns and Exchanges,Customer Service,0.82537
+12,IT Support,Technical Support,0.946157
+18,Service Outages and Maintenance,Service Outages and Maintenance,0.995175
+21,Human Resources,Human Resources,0.98734
+29,Customer Service,Technical Support,0.631902
+34,Billing and Payments,Billing and Payments,0.999376
+42,Customer Service,Product Support,0.540032
+55,Customer Service,Customer Service,0.984324
+60,Billing and Payments,Billing and Payments,0.9994
+66,Technical Support,IT Support,0.739818
+67,Product Support,Product Support,0.986747
+79,Technical Support,Product Support,0.994607
+112,Customer Service,Customer Service,0.869755
+121,Technical Support,Technical Support,0.606485
+133,Service Outages and Maintenance,Service Outages and Maintenance,0.995415
+154,Technical Support,Technical Support,0.998197
+156,Human Resources,IT Support,0.853916
+172,Technical Support,Technical Support,0.983874
+174,Technical Support,Technical Support,0.981329
+183,Customer Service,Customer Service,0.930907
+184,Technical Support,Technical Support,0.994838
+185,General Inquiry,Technical Support,0.544136
+200,Technical Support,Technical Support,0.994502
+208,Product Support,Product Support,0.989234
+212,IT Support,Product Support,0.476146
+225,Technical Support,Technical Support,0.997965
+240,Product Support,Human Resources,0.383708
+246,Product Support,Technical Support,0.795289
+251,Technical Support,Technical Support,0.904231
+254,Billing and Payments,Billing and Payments,0.999354
+260,Product Support,Technical Support,0.766938
+274,Technical Support,Technical Support,0.505919
+277,Technical Support,Technical Support,0.823849
+291,Customer Service,Human Resources,0.74208
+301,Billing and Payments,Billing and Payments,0.999187
+304,Customer Service,Customer Service,0.455323
+306,Technical Support,Technical Support,0.991005
+312,Technical Support,Technical Support,0.992603
+326,Technical Support,Technical Support,0.984742
+329,IT Support,Technical Support,0.440659
+333,Service Outages and Maintenance,Service Outages and Maintenance,0.991766
+340,Technical Support,Technical Support,0.75232
+342,Technical Support,Technical Support,0.679443
+346,Technical Support,Technical Support,0.952969
+353,Product Support,IT Support,0.553081
+356,Billing and Payments,Billing and Payments,0.999132
+363,Technical Support,Technical Support,0.996028
+364,Billing and Payments,Billing and Payments,0.999334
+378,Sales and Pre-Sales,Product Support,0.808404
+385,Product Support,Technical Support,0.876611
+417,Product Support,Technical Support,0.4577
+435,Technical Support,Customer Service,0.732183
+453,IT Support,Technical Support,0.59534
+471,Product Support,Product Support,0.973237
+476,Technical Support,Technical Support,0.998994
+482,Billing and Payments,Billing and Payments,0.999176
+491,Service Outages and Maintenance,Service Outages and Maintenance,0.997397
+502,Product Support,Product Support,0.784842
+509,Technical Support,Technical Support,0.97968
+528,Product Support,Product Support,0.903739
+554,Technical Support,Technical Support,0.994785
+555,Returns and Exchanges,Product Support,0.647102
+567,Technical Support,Technical Support,0.99666
+578,Technical Support,Technical Support,0.995826
+582,General Inquiry,Product Support,0.700617
+598,Technical Support,Service Outages and Maintenance,0.943112
+601,Service Outages and Maintenance,Service Outages and Maintenance,0.967524
+602,Customer Service,Technical Support,0.988172
+610,IT Support,Technical Support,0.732498
+633,Technical Support,Technical Support,0.973404
+653,Technical Support,Product Support,0.477637
+660,Technical Support,Product Support,0.812291
+679,Technical Support,Technical Support,0.995475
+692,Billing and Payments,Billing and Payments,0.99928
+724,Billing and Payments,Billing and Payments,0.999312
+731,Product Support,Product Support,0.255005
+751,General Inquiry,Product Support,0.841632
+752,Product Support,Technical Support,0.729843
+771,Customer Service,Customer Service,0.730194
+774,Technical Support,Customer Service,0.558439
+798,Product Support,Service Outages and Maintenance,0.816166
+813,Product Support,Sales and Pre-Sales,0.656115
+837,Billing and Payments,Billing and Payments,0.999266
+841,Technical Support,Product Support,0.685568
+851,IT Support,IT Support,0.779866
+893,IT Support,Technical Support,0.723456
+895,Customer Service,Technical Support,0.996351
+903,Customer Service,Billing and Payments,0.344554
+935,Technical Support,Product Support,0.985197
+938,IT Support,IT Support,0.724567
+953,IT Support,Technical Support,0.860648
+954,Technical Support,Technical Support,0.916712
+959,Customer Service,Customer Service,0.941207
+962,Technical Support,Product Support,0.987598
+969,Customer Service,Customer Service,0.994561
+972,Customer Service,Customer Service,0.933335
+976,Product Support,Technical Support,0.973572
+979,Billing and Payments,Billing and Payments,0.999247
+994,IT Support,IT Support,0.954365
+1005,Service Outages and Maintenance,IT Support,0.979779
+1027,Technical Support,Technical Support,0.991763
+1030,Billing and Payments,Billing and Payments,0.999345
+1033,Technical Support,Technical Support,0.998538
+1049,Product Support,Product Support,0.371621
+1056,Returns and Exchanges,Product Support,0.776585
+1061,IT Support,Technical Support,0.945974
+1064,Sales and Pre-Sales,Sales and Pre-Sales,0.884392
+1074,Customer Service,Customer Service,0.9174
+1087,Human Resources,Product Support,0.842981
+1127,Billing and Payments,Billing and Payments,0.999329
+1131,IT Support,IT Support,0.844068
+1139,Customer Service,Technical Support,0.918127
+1148,Product Support,Product Support,0.987732
+1152,Technical Support,Technical Support,0.985841
+1163,Billing and Payments,Billing and Payments,0.999231
+1165,Technical Support,Technical Support,0.57124
+1169,Returns and Exchanges,Customer Service,0.845773
+1177,Customer Service,Customer Service,0.985799
+1193,IT Support,IT Support,0.98258
+1197,Technical Support,Technical Support,0.966893
+1202,Product Support,Product Support,0.971821
+1208,Product Support,Customer Service,0.78869
+1218,Technical Support,Technical Support,0.887556
+1228,Human Resources,IT Support,0.798607
+1244,Sales and Pre-Sales,IT Support,0.764236
+1251,Product Support,Technical Support,0.98467
+1257,Technical Support,Product Support,0.818534
+1258,Technical Support,Technical Support,0.966743
+1301,Technical Support,Technical Support,0.978795
+1302,Product Support,Product Support,0.497276
+1308,Returns and Exchanges,Product Support,0.958895
+1318,Technical Support,Technical Support,0.897837
+1320,Product Support,Technical Support,0.644556
+1334,Product Support,Product Support,0.562893
+1341,Customer Service,IT Support,0.68363
+1348,IT Support,Product Support,0.836912
+1364,Technical Support,Technical Support,0.984907
+1370,Technical Support,Service Outages and Maintenance,0.975154
+1374,IT Support,IT Support,0.969146
+1406,General Inquiry,General Inquiry,0.552367
+1414,Service Outages and Maintenance,Service Outages and Maintenance,0.829878
+1418,Customer Service,Technical Support,0.837656
+1449,Technical Support,Technical Support,0.74011
+1453,Product Support,Product Support,0.474157
+1456,Product Support,Product Support,0.757317
+1461,Sales and Pre-Sales,IT Support,0.442565
+1466,IT Support,IT Support,0.898527
+1469,Product Support,Product Support,0.997442
+1479,Human Resources,Human Resources,0.996244
+1490,Customer Service,Technical Support,0.705801
+1496,Customer Service,Customer Service,0.792408
+1530,Product Support,Product Support,0.996334
+1538,Product Support,Technical Support,0.932703
+1545,Product Support,Product Support,0.887618
+1556,Technical Support,Product Support,0.630562
+1560,Billing and Payments,Billing and Payments,0.99928
+1561,Product Support,Product Support,0.938362
+1576,Billing and Payments,Technical Support,0.905192
+1595,Product Support,Technical Support,0.570761
+1603,IT Support,IT Support,0.926658
+1610,Customer Service,Customer Service,0.971327
+1618,IT Support,Service Outages and Maintenance,0.882284
+1648,Billing and Payments,Billing and Payments,0.999269
+1659,Technical Support,Product Support,0.542525
+1663,Sales and Pre-Sales,Sales and Pre-Sales,0.836917
+1667,Technical Support,Technical Support,0.972626
+1668,Billing and Payments,Billing and Payments,0.999194
+1676,General Inquiry,Customer Service,0.293568
+1681,Technical Support,IT Support,0.687433
+1682,Sales and Pre-Sales,Customer Service,0.825165
+1694,Technical Support,Product Support,0.963616
+1712,Technical Support,IT Support,0.67818
+1724,IT Support,Product Support,0.485077
+1725,IT Support,IT Support,0.976825
+1729,Customer Service,IT Support,0.903925
+1738,Technical Support,Returns and Exchanges,0.509694
+1744,Technical Support,Product Support,0.466748
+1745,IT Support,Product Support,0.967568
+1763,Technical Support,Product Support,0.916916
+1766,Returns and Exchanges,Returns and Exchanges,0.887231
+1770,General Inquiry,IT Support,0.826399
+1798,Technical Support,Technical Support,0.986407
+1817,Customer Service,Technical Support,0.995166
+1825,Billing and Payments,Billing and Payments,0.999284
+1828,Technical Support,Technical Support,0.880417
+1829,Returns and Exchanges,Technical Support,0.938918
+1857,IT Support,Technical Support,0.873092
+1858,Product Support,Product Support,0.930588
+1863,Product Support,Product Support,0.996317
+1865,Technical Support,Technical Support,0.990272
+1871,Technical Support,Technical Support,0.753301
+1878,Product Support,Product Support,0.994184
+1880,Service Outages and Maintenance,Product Support,0.993403
+1884,Technical Support,Technical Support,0.985261
+1887,Technical Support,Product Support,0.994632
+1918,IT Support,IT Support,0.989469
+1919,Product Support,Technical Support,0.887687
+1930,Technical Support,Technical Support,0.901894
+1937,Technical Support,Technical Support,0.639449
+1943,Product Support,Product Support,0.462627
+1951,Sales and Pre-Sales,Product Support,0.6349
+1956,Billing and Payments,Billing and Payments,0.999292
+1958,Technical Support,Customer Service,0.7233
+1969,Product Support,Technical Support,0.936685
+1974,Billing and Payments,Customer Service,0.988831
+1977,IT Support,Technical Support,0.888155
+1987,Sales and Pre-Sales,IT Support,0.970154
+1989,Customer Service,Technical Support,0.909302
+1993,Technical Support,Technical Support,0.817762
+2002,Product Support,Product Support,0.829078
+2016,Technical Support,Technical Support,0.805648
+2031,Returns and Exchanges,Product Support,0.891041
+2083,Technical Support,Technical Support,0.972671
+2084,Technical Support,Technical Support,0.999107
+2089,Customer Service,Customer Service,0.972608
+2092,Technical Support,Product Support,0.714537
+2100,Customer Service,Customer Service,0.590799
+2101,Technical Support,Technical Support,0.905827
+2122,IT Support,Technical Support,0.862008
+2132,IT Support,Technical Support,0.776906
+2135,Sales and Pre-Sales,IT Support,0.47329
+2136,Billing and Payments,IT Support,0.302187
+2152,Human Resources,Product Support,0.558198
+2175,Technical Support,Technical Support,0.995429
+2182,Service Outages and Maintenance,Service Outages and Maintenance,0.998099
+2187,Customer Service,Technical Support,0.69996
+2196,IT Support,IT Support,0.992297
+2205,Technical Support,Technical Support,0.810238
+2226,Technical Support,Technical Support,0.960921
+2257,Product Support,Technical Support,0.863662
+2262,Product Support,Customer Service,0.888772
+2268,Technical Support,Technical Support,0.95811
+2297,Customer Service,Customer Service,0.993493
+2306,Returns and Exchanges,Product Support,0.972362
+2319,Returns and Exchanges,Returns and Exchanges,0.570864
+2328,Billing and Payments,Billing and Payments,0.999327
+2335,IT Support,Product Support,0.947641
+2340,Customer Service,Technical Support,0.844321
+2349,Technical Support,Technical Support,0.99821
+2353,Technical Support,Technical Support,0.997281
+2366,Technical Support,Technical Support,0.642189
+2375,IT Support,Technical Support,0.996367
+2385,Customer Service,Technical Support,0.674814
+2394,Technical Support,Product Support,0.993913
+2403,Product Support,Product Support,0.854457
+2417,Technical Support,Technical Support,0.833558
+2422,Returns and Exchanges,IT Support,0.991046
+2429,Technical Support,Technical Support,0.984004
+2430,Billing and Payments,Billing and Payments,0.999096
+2468,Billing and Payments,IT Support,0.877075
+2487,Sales and Pre-Sales,Sales and Pre-Sales,0.965124
+2512,Returns and Exchanges,Technical Support,0.569862
+2520,Billing and Payments,Billing and Payments,0.999273
+2527,Billing and Payments,Billing and Payments,0.999314
+2542,Billing and Payments,Billing and Payments,0.567078
+2543,Product Support,Product Support,0.997041
+2549,Customer Service,Technical Support,0.892332
+2558,Product Support,Product Support,0.582121
+2562,Product Support,Product Support,0.963684
+2573,Customer Service,Customer Service,0.634544
+2582,Technical Support,IT Support,0.604589
+2585,Product Support,Product Support,0.923329
+2604,Product Support,Technical Support,0.614437
+2621,Returns and Exchanges,Technical Support,0.774256
+2631,Billing and Payments,Product Support,0.778891
+2652,Technical Support,Technical Support,0.970606
+2655,IT Support,Technical Support,0.997709
+2664,Technical Support,Technical Support,0.880453
+2667,Technical Support,Technical Support,0.997686
+2669,Service Outages and Maintenance,Service Outages and Maintenance,0.984531
+2676,Product Support,Product Support,0.830889
+2678,Service Outages and Maintenance,Service Outages and Maintenance,0.81188
+2697,Product Support,Product Support,0.557484
+2719,Sales and Pre-Sales,Product Support,0.881286
+2732,Technical Support,Technical Support,0.99369
+2733,IT Support,Technical Support,0.761712
+2750,Product Support,Product Support,0.508241
+2752,Billing and Payments,Billing and Payments,0.99905
+2753,Technical Support,Technical Support,0.702731
+2760,Service Outages and Maintenance,IT Support,0.893126
+2774,Product Support,Customer Service,0.621147
+2778,IT Support,IT Support,0.92708
+2790,Technical Support,Technical Support,0.99645
+2794,Customer Service,Technical Support,0.332548
+2796,Returns and Exchanges,Returns and Exchanges,0.969929
+2803,Product Support,Technical Support,0.954054
+2806,Technical Support,Technical Support,0.860284
+2826,Technical Support,Technical Support,0.946638
+2828,Technical Support,Technical Support,0.948687
+2829,Product Support,Technical Support,0.743054
+2834,Product Support,Product Support,0.580176
+2840,Customer Service,Technical Support,0.975802
+2842,Customer Service,Product Support,0.498359
+2902,Customer Service,Sales and Pre-Sales,0.696648
+2904,Returns and Exchanges,Billing and Payments,0.273459
+2908,Technical Support,Technical Support,0.997265
+2913,IT Support,Product Support,0.939604
+2917,Product Support,Customer Service,0.635248
+2931,Product Support,Product Support,0.662021
+2943,Product Support,Product Support,0.964613
+2945,Technical Support,Technical Support,0.942885
+2957,Technical Support,Product Support,0.926666
+2958,Product Support,Product Support,0.485349
+2972,Product Support,Product Support,0.771866
+2979,Customer Service,Returns and Exchanges,0.821421
+3003,Product Support,Product Support,0.782906
+3015,Billing and Payments,Billing and Payments,0.999285
+3027,General Inquiry,Human Resources,0.920977
+3088,Service Outages and Maintenance,Service Outages and Maintenance,0.996758
+3094,Billing and Payments,Billing and Payments,0.999224
+3105,Product Support,Technical Support,0.744036
+3110,Product Support,Technical Support,0.99345
+3113,Technical Support,Technical Support,0.948527
+3117,Product Support,Technical Support,0.994097
+3194,Technical Support,Technical Support,0.955606
+3235,Billing and Payments,Billing and Payments,0.999324
+3260,Customer Service,Sales and Pre-Sales,0.560584
+3271,IT Support,IT Support,0.450999
+3280,IT Support,IT Support,0.961128
+3283,Returns and Exchanges,Returns and Exchanges,0.502821
+3296,Service Outages and Maintenance,Service Outages and Maintenance,0.983005
+3304,IT Support,Technical Support,0.430661
+3310,Returns and Exchanges,Service Outages and Maintenance,0.440578
+3315,Human Resources,Product Support,0.998166
+3316,Human Resources,IT Support,0.622608
+3331,Human Resources,Product Support,0.765149
+3332,Technical Support,Product Support,0.855349
+3337,Returns and Exchanges,Technical Support,0.955257
+3359,IT Support,IT Support,0.874812
+3370,Product Support,IT Support,0.648582
+3372,IT Support,Product Support,0.980313
+3378,Customer Service,Customer Service,0.58566
+3388,Product Support,Product Support,0.992356
+3390,Technical Support,Technical Support,0.952127
+3404,Technical Support,Product Support,0.703731
+3406,Customer Service,Technical Support,0.973936
+3407,Product Support,Product Support,0.764323
+3441,Billing and Payments,Billing and Payments,0.999272
+3464,Service Outages and Maintenance,Product Support,0.99384
+3466,IT Support,IT Support,0.946896
+3471,Returns and Exchanges,Returns and Exchanges,0.991715
+3474,Product Support,Product Support,0.446216
+3475,Technical Support,Technical Support,0.90168
+3479,Technical Support,Technical Support,0.984591
+3481,Technical Support,Technical Support,0.924221
+3485,Technical Support,Technical Support,0.765566
+3507,Technical Support,IT Support,0.892463
+3526,Returns and Exchanges,Technical Support,0.724664
+3529,Technical Support,Technical Support,0.830664
+3554,Billing and Payments,Billing and Payments,0.999285
+3558,Product Support,IT Support,0.752179
+3566,Product Support,Product Support,0.942206
+3567,Customer Service,Technical Support,0.991541
+3572,IT Support,IT Support,0.979912
+3574,Technical Support,Customer Service,0.514469
+3580,Product Support,Product Support,0.908705
+3587,Returns and Exchanges,Technical Support,0.645051
+3592,Technical Support,Technical Support,0.708232
+3596,IT Support,IT Support,0.512643
+3598,Billing and Payments,IT Support,0.839156
+3604,Customer Service,Customer Service,0.963608
+3623,Returns and Exchanges,Returns and Exchanges,0.945103
+3625,Technical Support,Technical Support,0.996121
+3645,IT Support,Customer Service,0.526587
+3670,Human Resources,Human Resources,0.996488
+3676,Billing and Payments,IT Support,0.546573
+3685,Technical Support,Technical Support,0.999303
+3714,IT Support,Technical Support,0.99273
+3716,Technical Support,Technical Support,0.976576
+3729,IT Support,Product Support,0.809496
+3737,Technical Support,Technical Support,0.936184
+3740,Product Support,Technical Support,0.807885
+3749,Product Support,Product Support,0.510005
+3756,Product Support,Product Support,0.962002
+3758,Customer Service,Technical Support,0.426441
+3777,Technical Support,IT Support,0.808312
+3778,Sales and Pre-Sales,Customer Service,0.835388
+3780,Customer Service,Sales and Pre-Sales,0.91837
+3788,Technical Support,Technical Support,0.996558
+3792,Product Support,Customer Service,0.305176
+3797,Product Support,Product Support,0.986665
+3830,Technical Support,Technical Support,0.597036
+3833,Technical Support,Technical Support,0.957676
+3841,IT Support,Technical Support,0.93353
+3844,Technical Support,Product Support,0.411503
+3871,Customer Service,General Inquiry,0.411944
+3905,IT Support,Technical Support,0.739669
+3924,Billing and Payments,Billing and Payments,0.999381
+3943,IT Support,Technical Support,0.972029
+3946,Billing and Payments,Billing and Payments,0.999113
+3964,Product Support,Product Support,0.939581
+3967,Technical Support,Product Support,0.836895
+3971,Product Support,Customer Service,0.572343
+3975,IT Support,Technical Support,0.823631
+3982,Customer Service,Product Support,0.603365
+3983,Customer Service,Technical Support,0.719796
+3999,Product Support,Product Support,0.977602
+4013,Billing and Payments,Billing and Payments,0.999303
+4027,IT Support,IT Support,0.967754
+4033,Technical Support,Technical Support,0.992709
+4038,Product Support,IT Support,0.349418
+4042,Service Outages and Maintenance,Product Support,0.762058
+4046,Product Support,Product Support,0.718573
+4061,Product Support,Technical Support,0.981696
+4069,Technical Support,Technical Support,0.998363
+4075,Service Outages and Maintenance,Service Outages and Maintenance,0.994075
+4087,General Inquiry,Technical Support,0.743464
+4117,Product Support,Product Support,0.954177
+4120,Product Support,Product Support,0.884605
+4130,Billing and Payments,Billing and Payments,0.999248
+4132,Technical Support,Technical Support,0.997414
+4138,IT Support,IT Support,0.838791
+4146,Product Support,Technical Support,0.992656
+4150,Billing and Payments,Billing and Payments,0.999341
+4156,Product Support,Product Support,0.73192
+4158,Technical Support,Technical Support,0.912632
+4173,Billing and Payments,Billing and Payments,0.999308
+4185,IT Support,Product Support,0.974383
+4196,Billing and Payments,Billing and Payments,0.999246
+4197,Product Support,Product Support,0.760235
+4252,Product Support,Technical Support,0.975878
+4258,Product Support,IT Support,0.382386
+4284,Product Support,Product Support,0.99717
+4288,Technical Support,Customer Service,0.931037
+4293,IT Support,IT Support,0.997801
+4297,Human Resources,Product Support,0.427921
+4301,Customer Service,Product Support,0.559871
+4303,IT Support,IT Support,0.960981
+4314,Technical Support,Technical Support,0.769071
+4333,IT Support,Technical Support,0.917176
+4344,Product Support,Technical Support,0.995781
+4345,IT Support,Technical Support,0.657799
+4347,Customer Service,Technical Support,0.899502
+4350,Customer Service,Customer Service,0.855805
+4373,IT Support,Product Support,0.745821
+4380,Human Resources,Human Resources,0.99614
+4398,IT Support,IT Support,0.731857
+4407,IT Support,Technical Support,0.991252
+4409,IT Support,IT Support,0.940277
+4419,Product Support,Product Support,0.895192
+4423,Returns and Exchanges,Customer Service,0.768201
+4482,Billing and Payments,Billing and Payments,0.999371
+4483,Billing and Payments,Product Support,0.991878
+4496,Product Support,Technical Support,0.824731
+4537,Product Support,Customer Service,0.437034
+4543,IT Support,IT Support,0.962974
+4555,Technical Support,Technical Support,0.990647
+4556,Billing and Payments,Product Support,0.872715
+4559,General Inquiry,General Inquiry,0.885376
+4566,Customer Service,Product Support,0.390687
+4577,Billing and Payments,Billing and Payments,0.999364
+4587,Technical Support,Customer Service,0.545615
+4614,Returns and Exchanges,Technical Support,0.978286
+4619,Technical Support,Technical Support,0.996887
+4621,Customer Service,Returns and Exchanges,0.588123
+4637,IT Support,Technical Support,0.856753
+4661,Product Support,Technical Support,0.940525
+4682,Customer Service,Customer Service,0.990894
+4693,Customer Service,Customer Service,0.949831
+4695,IT Support,Technical Support,0.541827
+4715,Human Resources,Technical Support,0.379385
+4720,Billing and Payments,IT Support,0.823402
+4729,Customer Service,Product Support,0.677927
+4730,Product Support,Product Support,0.609047
+4733,Customer Service,Product Support,0.907482
+4740,Returns and Exchanges,Technical Support,0.566495
+4754,Billing and Payments,Billing and Payments,0.998893
+4771,Customer Service,Technical Support,0.49164
+4780,Product Support,Technical Support,0.884301
+4790,Customer Service,Customer Service,0.859291
+4801,Billing and Payments,Technical Support,0.429699
+4802,Technical Support,Product Support,0.336943
+4810,Sales and Pre-Sales,Sales and Pre-Sales,0.598223
+4816,Product Support,Product Support,0.767896
+4826,IT Support,IT Support,0.48763
+4832,Technical Support,Service Outages and Maintenance,0.39627
+4835,Billing and Payments,Billing and Payments,0.999357
+4875,IT Support,IT Support,0.993553
+4896,Technical Support,Technical Support,0.986296
+4906,Product Support,Customer Service,0.541937
+4929,IT Support,Technical Support,0.993387
+4934,Returns and Exchanges,Product Support,0.419901
+4938,IT Support,IT Support,0.992898
+4962,General Inquiry,Technical Support,0.976661
+4977,Returns and Exchanges,Technical Support,0.968175
+4984,Customer Service,Customer Service,0.954935
+5001,Customer Service,Technical Support,0.939847
+5022,IT Support,IT Support,0.979581
+5023,Sales and Pre-Sales,Customer Service,0.806669
+5024,Technical Support,Returns and Exchanges,0.69252
+5029,Customer Service,Customer Service,0.840323
+5031,Product Support,Technical Support,0.972539
+5035,Customer Service,Technical Support,0.724652
+5067,IT Support,Customer Service,0.919022
+5083,Technical Support,Technical Support,0.998757
+5087,Product Support,Product Support,0.444786
+5096,Sales and Pre-Sales,Sales and Pre-Sales,0.459848
+5128,Technical Support,Technical Support,0.701077
+5140,Customer Service,Customer Service,0.80259
+5220,Service Outages and Maintenance,Service Outages and Maintenance,0.581651
+5229,Product Support,Service Outages and Maintenance,0.689373
+5232,Product Support,Product Support,0.99115
+5249,Product Support,Product Support,0.976388
+5265,Product Support,IT Support,0.388005
+5282,Billing and Payments,Billing and Payments,0.999306
+5283,Technical Support,Technical Support,0.999206
+5314,Product Support,Customer Service,0.772012
+5316,Technical Support,Product Support,0.860915
+5317,Customer Service,Customer Service,0.983931
+5325,IT Support,Product Support,0.990784
+5331,Product Support,Product Support,0.844774
+5342,Customer Service,Technical Support,0.995488
+5368,Billing and Payments,Billing and Payments,0.999324
+5377,Customer Service,Customer Service,0.528803
+5378,IT Support,Technical Support,0.849178
+5384,Product Support,Technical Support,0.939116
+5393,Human Resources,Human Resources,0.995267
+5430,Technical Support,Technical Support,0.914923
+5433,IT Support,Service Outages and Maintenance,0.970286
+5439,Technical Support,Technical Support,0.959594
+5441,Sales and Pre-Sales,Billing and Payments,0.610222
+5447,Technical Support,Product Support,0.982511
+5481,Product Support,Product Support,0.993579
+5495,Technical Support,Technical Support,0.959626
+5500,Technical Support,Product Support,0.524839
+5514,Customer Service,Technical Support,0.934201
+5529,Technical Support,IT Support,0.929066
+5551,Technical Support,Product Support,0.847337
+5552,Billing and Payments,Billing and Payments,0.99938
+5567,IT Support,IT Support,0.665264
+5573,Product Support,Product Support,0.994434
+5597,Technical Support,Technical Support,0.962023
+5606,Product Support,Product Support,0.953487
+5611,Product Support,IT Support,0.831001
+5614,Customer Service,Returns and Exchanges,0.837622
+5631,Customer Service,Customer Service,0.635294
+5645,Product Support,Product Support,0.993403
+5668,Customer Service,Customer Service,0.97101
+5677,Technical Support,IT Support,0.805386
+5678,Service Outages and Maintenance,Service Outages and Maintenance,0.982934
+5737,Technical Support,Technical Support,0.980355
+5757,Product Support,Technical Support,0.721373
+5777,Product Support,Product Support,0.994512
+5793,Customer Service,Customer Service,0.886729
+5794,Product Support,Product Support,0.942499
+5823,Customer Service,IT Support,0.914905
+5853,Technical Support,Customer Service,0.413248
+5867,Technical Support,Technical Support,0.888407
+5877,Technical Support,Technical Support,0.963115
+5887,Technical Support,Customer Service,0.420954
+5898,Customer Service,IT Support,0.317308
+5900,Technical Support,Technical Support,0.961898
+5904,Technical Support,Sales and Pre-Sales,0.281254
+5914,Customer Service,Technical Support,0.901656
+5917,Returns and Exchanges,Returns and Exchanges,0.960733
+5922,Product Support,Product Support,0.892187
+5942,Technical Support,Technical Support,0.9953
+5947,Product Support,Product Support,0.717879
+5955,Technical Support,Technical Support,0.985781
+5956,Service Outages and Maintenance,IT Support,0.987027
+5973,Technical Support,Technical Support,0.68469
+6001,Customer Service,Technical Support,0.986718
+6005,Technical Support,Technical Support,0.867301
+6030,Product Support,Product Support,0.749891
+6034,Billing and Payments,Billing and Payments,0.999397
+6042,Billing and Payments,Billing and Payments,0.999101
+6055,Customer Service,Customer Service,0.799641
+6072,Technical Support,Technical Support,0.914502
+6100,Technical Support,Product Support,0.52004
+6105,Customer Service,Customer Service,0.989417
+6113,Product Support,Technical Support,0.842986
+6130,IT Support,Technical Support,0.881231
+6142,IT Support,Service Outages and Maintenance,0.972795
+6151,Technical Support,Technical Support,0.97648
+6169,Billing and Payments,Customer Service,0.97473
+6173,IT Support,Technical Support,0.914073
+6179,Billing and Payments,Billing and Payments,0.999336
+6192,Billing and Payments,Billing and Payments,0.950075
+6210,Customer Service,Customer Service,0.751428
+6219,Customer Service,Product Support,0.743906
+6229,Billing and Payments,Billing and Payments,0.999133
+6240,Technical Support,Technical Support,0.539254
+6261,Technical Support,Technical Support,0.995729
+6270,Customer Service,Customer Service,0.991429
+6272,Customer Service,Customer Service,0.981246
+6276,Customer Service,Technical Support,0.920486
+6279,Product Support,Product Support,0.881804
+6282,Product Support,Technical Support,0.978379
+6295,IT Support,Technical Support,0.995253
+6300,IT Support,IT Support,0.956742
+6327,Sales and Pre-Sales,Sales and Pre-Sales,0.976088
+6339,Technical Support,Technical Support,0.984764
+6345,Technical Support,Technical Support,0.953449
+6350,Billing and Payments,Billing and Payments,0.99931
+6378,Product Support,Product Support,0.441927
+6384,Technical Support,Technical Support,0.973981
+6402,Technical Support,Technical Support,0.983613
+6410,General Inquiry,General Inquiry,0.424191
+6412,Technical Support,Technical Support,0.969063
+6436,Technical Support,Technical Support,0.998152
+6441,Technical Support,Technical Support,0.989817
+6450,Technical Support,Technical Support,0.866748
+6479,Customer Service,Technical Support,0.875391
+6503,Billing and Payments,Technical Support,0.656501
+6517,IT Support,IT Support,0.544816
+6533,Technical Support,Technical Support,0.612452
+6546,IT Support,Human Resources,0.343625
+6547,IT Support,IT Support,0.932712
+6555,Technical Support,Technical Support,0.972838
+6557,Human Resources,Customer Service,0.592249
+6562,Customer Service,Customer Service,0.481482
+6575,Technical Support,Product Support,0.795528
+6578,Technical Support,Technical Support,0.988208
+6579,Customer Service,Technical Support,0.616076
+6581,Technical Support,Technical Support,0.993843
+6587,Returns and Exchanges,Returns and Exchanges,0.851848
+6588,Technical Support,Technical Support,0.846061
+6604,Product Support,Product Support,0.995712
+6608,Sales and Pre-Sales,IT Support,0.585222
+6615,Technical Support,Technical Support,0.977034
+6619,IT Support,IT Support,0.993375
+6652,General Inquiry,Customer Service,0.520345
+6653,IT Support,IT Support,0.928792
+6658,Billing and Payments,Technical Support,0.944616
+6668,Technical Support,Technical Support,0.98883
+6676,Billing and Payments,Technical Support,0.568814
+6696,IT Support,Customer Service,0.9488
+6740,Billing and Payments,Billing and Payments,0.999261
+6750,IT Support,IT Support,0.521941
+6762,Technical Support,Product Support,0.853381
+6780,Product Support,Technical Support,0.993722
+6790,Technical Support,Technical Support,0.648132
+6802,Product Support,Product Support,0.834366
+6810,Product Support,Product Support,0.931045
+6826,IT Support,Technical Support,0.56327
+6833,Technical Support,Technical Support,0.975672
+6868,Product Support,Product Support,0.436012
+6883,Product Support,Customer Service,0.80986
+6892,IT Support,IT Support,0.987753
+6909,Technical Support,Technical Support,0.913478
+6911,Returns and Exchanges,IT Support,0.693861
+6946,Product Support,Technical Support,0.818525
+6950,Technical Support,Technical Support,0.994887
+6973,Technical Support,Product Support,0.762927
+6991,Customer Service,Technical Support,0.764287
+6992,Product Support,Technical Support,0.970563
+7021,Customer Service,Service Outages and Maintenance,0.708304
+7079,Technical Support,Technical Support,0.405456
+7080,IT Support,Technical Support,0.661716
+7081,Product Support,Product Support,0.561667
+7084,IT Support,Technical Support,0.992706
+7094,Technical Support,Technical Support,0.953795
+7107,Technical Support,Technical Support,0.986142
+7111,Service Outages and Maintenance,Service Outages and Maintenance,0.991976
+7116,Customer Service,Customer Service,0.991009
+7129,Customer Service,Technical Support,0.361516
+7133,IT Support,IT Support,0.637275
+7185,Product Support,Technical Support,0.997099
+7216,Technical Support,Technical Support,0.949951
+7232,Returns and Exchanges,IT Support,0.672906
+7238,Customer Service,Customer Service,0.593646
+7244,IT Support,IT Support,0.966047
+7255,Sales and Pre-Sales,Technical Support,0.993463
+7263,IT Support,IT Support,0.712485
+7280,Billing and Payments,Billing and Payments,0.998634
+7299,Billing and Payments,Billing and Payments,0.999238
+7306,Customer Service,Technical Support,0.747877
+7307,Returns and Exchanges,Returns and Exchanges,0.759596
+7315,Product Support,Product Support,0.979832
+7319,Service Outages and Maintenance,Service Outages and Maintenance,0.970193
+7323,Customer Service,Product Support,0.873877
+7367,Technical Support,Technical Support,0.99287
+7377,Billing and Payments,Billing and Payments,0.999447
+7380,IT Support,IT Support,0.99683
+7384,Technical Support,Technical Support,0.764038
+7390,Customer Service,Customer Service,0.990199
+7396,Product Support,Billing and Payments,0.837767
+7401,Service Outages and Maintenance,Service Outages and Maintenance,0.821261
+7402,IT Support,IT Support,0.995521
+7432,IT Support,IT Support,0.797719
+7437,Human Resources,Customer Service,0.575578
+7450,Billing and Payments,Billing and Payments,0.999328
+7466,IT Support,Technical Support,0.909266
+7470,Technical Support,Technical Support,0.720287
+7484,Technical Support,Technical Support,0.998668
+7486,Technical Support,Technical Support,0.9883
+7490,Technical Support,IT Support,0.585908
+7501,IT Support,IT Support,0.487856
+7507,Customer Service,Customer Service,0.984576
+7543,IT Support,IT Support,0.964604
+7548,Customer Service,Customer Service,0.497969
+7561,Technical Support,Technical Support,0.989486
+7568,Technical Support,IT Support,0.618373
+7583,Product Support,Product Support,0.743536
+7608,Technical Support,Technical Support,0.978032
+7621,Customer Service,Customer Service,0.883887
+7624,Customer Service,IT Support,0.408248
+7629,Product Support,Technical Support,0.555102
+7645,Product Support,Product Support,0.991121
+7648,Customer Service,Technical Support,0.815783
+7650,Product Support,Sales and Pre-Sales,0.395559
+7657,Sales and Pre-Sales,Sales and Pre-Sales,0.934722
+7680,Service Outages and Maintenance,Service Outages and Maintenance,0.896164
+7689,IT Support,Technical Support,0.960054
+7703,Sales and Pre-Sales,Returns and Exchanges,0.584381
+7704,Product Support,IT Support,0.937802
+7721,Service Outages and Maintenance,Service Outages and Maintenance,0.841145
+7722,Technical Support,Technical Support,0.971868
+7725,Product Support,Product Support,0.868025
+7728,Technical Support,Technical Support,0.899679
+7740,General Inquiry,General Inquiry,0.628284
+7741,Sales and Pre-Sales,IT Support,0.912492
+7744,Billing and Payments,IT Support,0.238207
+7758,Service Outages and Maintenance,Service Outages and Maintenance,0.99347
+7783,Product Support,Product Support,0.721392
+7807,Service Outages and Maintenance,IT Support,0.60744
+7808,Returns and Exchanges,Service Outages and Maintenance,0.36781
+7811,IT Support,Technical Support,0.924859
+7852,Product Support,Technical Support,0.457237
+7860,Technical Support,Technical Support,0.960856
+7868,Product Support,Product Support,0.944956
+7881,Human Resources,Technical Support,0.782008
+7888,Technical Support,Product Support,0.96649
+7892,Returns and Exchanges,Returns and Exchanges,0.894118
+7894,Technical Support,Technical Support,0.981272
+7903,IT Support,Product Support,0.986119
+7906,IT Support,Customer Service,0.657281
+7914,Product Support,Technical Support,0.967722
+7939,Technical Support,Technical Support,0.812883
+7951,Product Support,Sales and Pre-Sales,0.946209
+7953,Billing and Payments,Billing and Payments,0.999054
+7966,Technical Support,Technical Support,0.993215
+7970,Technical Support,Technical Support,0.900782
+7977,Technical Support,Technical Support,0.847866
+7990,Customer Service,Customer Service,0.657519
+7997,Human Resources,Human Resources,0.643445
+8008,IT Support,IT Support,0.909272
+8027,Customer Service,Customer Service,0.957846
+8040,Human Resources,Product Support,0.854441
+8042,IT Support,IT Support,0.803461
+8057,Customer Service,IT Support,0.453132
+8079,IT Support,IT Support,0.986961
+8092,IT Support,IT Support,0.987416
+8095,Product Support,Product Support,0.46192
+8097,Sales and Pre-Sales,Sales and Pre-Sales,0.681948
+8115,Human Resources,Human Resources,0.661717
+8127,Billing and Payments,Billing and Payments,0.99931
+8138,Customer Service,Customer Service,0.981591
+8150,IT Support,Technical Support,0.977176
+8153,Billing and Payments,Technical Support,0.92803
+8166,Returns and Exchanges,Returns and Exchanges,0.72066
+8176,Returns and Exchanges,Returns and Exchanges,0.920852
+8180,Customer Service,Technical Support,0.990797
+8198,Customer Service,Customer Service,0.967627
+8208,Technical Support,Technical Support,0.970416
+8209,Technical Support,Technical Support,0.997251
+8210,Technical Support,Technical Support,0.974679
+8227,Technical Support,Technical Support,0.997326
+8235,Technical Support,IT Support,0.560181
+8237,Product Support,Product Support,0.885527
+8240,Service Outages and Maintenance,Technical Support,0.845962
+8258,Customer Service,Product Support,0.978139
+8305,IT Support,IT Support,0.992644
+8308,Technical Support,IT Support,0.447212
+8322,Product Support,Product Support,0.78964
+8325,Customer Service,Customer Service,0.958366
+8347,Customer Service,IT Support,0.406689
+8352,Sales and Pre-Sales,Product Support,0.614978
+8385,Product Support,Product Support,0.532558
+8397,Service Outages and Maintenance,Service Outages and Maintenance,0.995898
+8409,Service Outages and Maintenance,Technical Support,0.986696
+8414,Human Resources,Human Resources,0.936751
+8423,Sales and Pre-Sales,Customer Service,0.93921
+8424,Customer Service,Returns and Exchanges,0.624444
+8433,Customer Service,Product Support,0.577928
+8435,General Inquiry,IT Support,0.590215
+8439,Technical Support,Technical Support,0.89579
+8457,IT Support,Technical Support,0.545605
+8472,IT Support,Technical Support,0.924979
+8475,Technical Support,Technical Support,0.99767
+8488,Technical Support,Customer Service,0.532135
+8491,IT Support,IT Support,0.98248
+8497,Returns and Exchanges,Product Support,0.992174
+8519,Product Support,Product Support,0.894038
+8548,Sales and Pre-Sales,Product Support,0.596327
+8564,IT Support,Technical Support,0.988356
+8577,IT Support,IT Support,0.802786
+8648,Customer Service,Technical Support,0.355301
+8665,Technical Support,Technical Support,0.952016
+8675,Service Outages and Maintenance,Service Outages and Maintenance,0.913663
+8689,Product Support,Product Support,0.967293
+8691,Billing and Payments,Billing and Payments,0.999323
+8732,Service Outages and Maintenance,IT Support,0.862654
+8735,Customer Service,Customer Service,0.986648
+8740,Technical Support,Technical Support,0.891457
+8747,Technical Support,Technical Support,0.992292
+8763,Customer Service,Technical Support,0.377698
+8785,Product Support,Product Support,0.50427
+8786,Customer Service,Customer Service,0.866376
+8791,Billing and Payments,Billing and Payments,0.999337
+8807,Sales and Pre-Sales,Product Support,0.76186
+8816,Returns and Exchanges,Technical Support,0.398773
+8834,Technical Support,Technical Support,0.974388
+8852,Customer Service,Customer Service,0.855075
+8855,IT Support,IT Support,0.824633
+8867,Technical Support,Customer Service,0.791995
+8886,IT Support,Customer Service,0.384708
+8899,IT Support,IT Support,0.94402
+8911,IT Support,Technical Support,0.99933
+8913,Technical Support,Sales and Pre-Sales,0.984442
+8929,Product Support,Returns and Exchanges,0.829514
+8933,Technical Support,Technical Support,0.990911
+8949,Product Support,Technical Support,0.695049
+8975,Product Support,Technical Support,0.980757
+8991,Returns and Exchanges,Returns and Exchanges,0.571323
+9012,Customer Service,Returns and Exchanges,0.806769
+9040,Technical Support,Technical Support,0.979761
+9043,Technical Support,Technical Support,0.604173
+9062,Technical Support,Product Support,0.968719
+9078,Product Support,Product Support,0.99625
+9097,IT Support,Technical Support,0.917888
+9103,Product Support,Product Support,0.976268
+9108,Technical Support,Technical Support,0.902213
+9109,Customer Service,Technical Support,0.5094
+9112,IT Support,IT Support,0.816077
+9156,Product Support,Product Support,0.997258
+9165,Customer Service,Product Support,0.562659
+9189,Technical Support,Technical Support,0.869284
+9196,Technical Support,Technical Support,0.967477
+9221,General Inquiry,General Inquiry,0.875155
+9235,Technical Support,Technical Support,0.982045
+9262,Billing and Payments,IT Support,0.876262
+9267,Product Support,Technical Support,0.988303
+9273,IT Support,Technical Support,0.592646
+9289,Product Support,Technical Support,0.743449
+9297,Technical Support,Technical Support,0.998765
+9319,Product Support,Product Support,0.4533
+9328,Technical Support,Technical Support,0.410143
+9332,Technical Support,Technical Support,0.965274
+9359,Product Support,Product Support,0.974628
+9369,Sales and Pre-Sales,IT Support,0.523361
+9387,Technical Support,Technical Support,0.999142
+9394,Technical Support,Technical Support,0.545541
+9424,Customer Service,Customer Service,0.572992
+9425,Product Support,Product Support,0.985072
+9433,General Inquiry,Technical Support,0.987156
+9436,IT Support,IT Support,0.966778
+9440,Technical Support,Technical Support,0.925849
+9442,Customer Service,Technical Support,0.997233
+9458,General Inquiry,Technical Support,0.238737
+9469,Sales and Pre-Sales,IT Support,0.442071
+9479,Technical Support,Technical Support,0.969596
+9485,IT Support,Technical Support,0.761092
+9501,IT Support,Customer Service,0.866187
+9523,Sales and Pre-Sales,IT Support,0.633313
+9533,Technical Support,Technical Support,0.570228
+9544,IT Support,IT Support,0.992433
+9555,Technical Support,Technical Support,0.994453
+9559,Service Outages and Maintenance,Service Outages and Maintenance,0.986616
+9569,Product Support,Product Support,0.938307
+9572,Technical Support,Technical Support,0.921899
+9575,IT Support,IT Support,0.992435
+9578,Technical Support,Technical Support,0.997684
+9584,Human Resources,IT Support,0.347652
+9596,Returns and Exchanges,Product Support,0.901738
+9620,Sales and Pre-Sales,Returns and Exchanges,0.66695
+9626,Technical Support,Technical Support,0.98742
+9664,Billing and Payments,Customer Service,0.992855
+9666,Product Support,Technical Support,0.704857
+9699,Technical Support,Customer Service,0.942998
+9734,Technical Support,Product Support,0.977587
+9737,IT Support,Technical Support,0.9573
+9747,Technical Support,Technical Support,0.964703
+9751,IT Support,IT Support,0.980894
+9753,Product Support,Product Support,0.996043
+9789,Human Resources,IT Support,0.726065
+9798,Customer Service,Customer Service,0.993628
+9813,Technical Support,Technical Support,0.973448
+9815,Product Support,Technical Support,0.983676
+9831,Product Support,Product Support,0.765688
+9934,Billing and Payments,Billing and Payments,0.999251
+9959,Product Support,Customer Service,0.571277
+9983,Service Outages and Maintenance,Service Outages and Maintenance,0.490836
+10029,Customer Service,Technical Support,0.983552
+10037,Sales and Pre-Sales,Sales and Pre-Sales,0.737058
+10043,IT Support,Technical Support,0.991434
+10051,Technical Support,Technical Support,0.60223
+10057,General Inquiry,Technical Support,0.925226
+10067,Service Outages and Maintenance,Service Outages and Maintenance,0.99707
+10081,Customer Service,Product Support,0.900218
+10086,IT Support,Product Support,0.648106
+10124,IT Support,Customer Service,0.968694
+10130,Product Support,Technical Support,0.924735
+10145,Technical Support,Technical Support,0.965825
+10159,Product Support,Customer Service,0.482688
+10161,Customer Service,Customer Service,0.799201
+10170,Customer Service,Customer Service,0.504932
+10175,Technical Support,Billing and Payments,0.785465
+10176,Product Support,Technical Support,0.993977
+10178,Sales and Pre-Sales,Technical Support,0.599911
+10183,Customer Service,Technical Support,0.668076
+10204,Product Support,Product Support,0.96347
+10211,Technical Support,Customer Service,0.659773
+10213,Returns and Exchanges,Technical Support,0.518158
+10217,Sales and Pre-Sales,Sales and Pre-Sales,0.818371
+10219,Technical Support,Technical Support,0.997646
+10221,Technical Support,Technical Support,0.931071
+10223,Product Support,Product Support,0.862619
+10225,Technical Support,Product Support,0.67822
+10232,Returns and Exchanges,Billing and Payments,0.778205
+10233,IT Support,Product Support,0.724093
+10235,Technical Support,IT Support,0.561341
+10238,Technical Support,Customer Service,0.457962
+10255,Sales and Pre-Sales,Billing and Payments,0.777215
+10263,IT Support,Technical Support,0.763363
+10273,Technical Support,Technical Support,0.988551
+10288,Sales and Pre-Sales,Technical Support,0.863592
+10291,Sales and Pre-Sales,Sales and Pre-Sales,0.662573
+10328,Service Outages and Maintenance,Technical Support,0.920409
+10329,Technical Support,Technical Support,0.995453
+10349,Technical Support,Technical Support,0.994998
+10350,Product Support,Technical Support,0.569237
+10365,Billing and Payments,Billing and Payments,0.997727
+10366,Customer Service,Technical Support,0.983337
+10374,Billing and Payments,Technical Support,0.776818
+10381,IT Support,Billing and Payments,0.943999
+10396,Technical Support,Technical Support,0.990985
+10399,Service Outages and Maintenance,Product Support,0.556102
+10409,Technical Support,Technical Support,0.99776
+10420,IT Support,Service Outages and Maintenance,0.357695
+10424,Customer Service,Technical Support,0.865673
+10442,Technical Support,Technical Support,0.997979
+10449,Technical Support,Technical Support,0.978097
+10450,Technical Support,Technical Support,0.621457
+10456,Technical Support,IT Support,0.98421
+10474,Billing and Payments,Billing and Payments,0.999325
+10510,Service Outages and Maintenance,Service Outages and Maintenance,0.995728
+10516,Product Support,Product Support,0.99214
+10535,Sales and Pre-Sales,Product Support,0.725386
+10540,Technical Support,Customer Service,0.475976
+10547,Billing and Payments,Billing and Payments,0.999204
+10553,Technical Support,Technical Support,0.994227
+10554,Product Support,Technical Support,0.295494
+10562,Product Support,Returns and Exchanges,0.53652
+10588,Returns and Exchanges,Product Support,0.733901
+10598,Technical Support,Product Support,0.938681
+10599,Customer Service,Customer Service,0.878584
+10610,Product Support,Customer Service,0.985142
+10634,Customer Service,Billing and Payments,0.981425
+10645,Returns and Exchanges,Customer Service,0.838624
+10659,Service Outages and Maintenance,Service Outages and Maintenance,0.830812
+10662,Technical Support,Technical Support,0.986341
+10671,Service Outages and Maintenance,Service Outages and Maintenance,0.997996
+10673,Customer Service,Billing and Payments,0.885912
+10678,Customer Service,Product Support,0.569122
+10685,Technical Support,Technical Support,0.929506
+10686,Technical Support,Product Support,0.96699
+10692,Billing and Payments,Technical Support,0.942823
+10695,IT Support,Customer Service,0.765481
+10731,Customer Service,Customer Service,0.7801
+10733,Customer Service,Product Support,0.933564
+10748,Technical Support,Technical Support,0.958311
+10759,Product Support,IT Support,0.367244
+10765,Product Support,Technical Support,0.989849
+10767,Technical Support,Technical Support,0.972817
+10786,Technical Support,Product Support,0.645116
+10799,Customer Service,IT Support,0.31996
+10805,Customer Service,Technical Support,0.702256
+10808,Product Support,Product Support,0.609759
+10835,Product Support,Product Support,0.995206
+10838,Product Support,Product Support,0.834701
+10843,Billing and Payments,Billing and Payments,0.999288
+10844,Technical Support,Technical Support,0.965425
+10859,Technical Support,Technical Support,0.94714
+10883,Human Resources,Human Resources,0.532913
+10891,Service Outages and Maintenance,IT Support,0.49036
+10897,Product Support,Product Support,0.868885
+10898,Customer Service,Technical Support,0.987481
+10919,Technical Support,Technical Support,0.52983
+10920,Returns and Exchanges,Technical Support,0.996941
+10929,Billing and Payments,Technical Support,0.780361
+10942,Technical Support,Technical Support,0.997652
+10957,IT Support,Customer Service,0.422776
+10964,Service Outages and Maintenance,Service Outages and Maintenance,0.9963
+10965,Customer Service,Customer Service,0.546412
+10968,Returns and Exchanges,Technical Support,0.646387
+10975,Product Support,Technical Support,0.825803
+10985,Product Support,Product Support,0.987257
+11026,Technical Support,Technical Support,0.994761
+11030,Technical Support,Technical Support,0.991248
+11032,Customer Service,Technical Support,0.780613
+11037,Technical Support,Technical Support,0.916517
+11050,Technical Support,IT Support,0.94009
+11054,Service Outages and Maintenance,Product Support,0.928296
+11069,Human Resources,IT Support,0.759773
+11073,Technical Support,Technical Support,0.956291
+11093,Technical Support,Technical Support,0.952427
+11104,Billing and Payments,Billing and Payments,0.999405
+11120,Technical Support,Technical Support,0.992257
+11127,Returns and Exchanges,Returns and Exchanges,0.593312
+11131,Technical Support,Technical Support,0.995291
+11139,Technical Support,Technical Support,0.808531
+11146,Product Support,Customer Service,0.614096
+11156,Billing and Payments,Billing and Payments,0.999268
+11157,Sales and Pre-Sales,Product Support,0.965344
+11161,Customer Service,IT Support,0.991033
+11174,Billing and Payments,Billing and Payments,0.999332
+11191,Technical Support,Technical Support,0.721593
+11209,IT Support,Technical Support,0.990975
+11212,IT Support,IT Support,0.724291
+11214,Technical Support,IT Support,0.987386
+11220,Customer Service,Customer Service,0.988177
+11229,Technical Support,Technical Support,0.969542
+11236,Technical Support,Technical Support,0.523099
+11237,Product Support,Customer Service,0.589469
+11249,Sales and Pre-Sales,IT Support,0.468269
+11268,Product Support,Product Support,0.431109
+11277,Product Support,Product Support,0.97878
+11282,Customer Service,Technical Support,0.849006
+11298,Technical Support,IT Support,0.316207
+11333,IT Support,IT Support,0.988015
+11337,Billing and Payments,Product Support,0.461526
+11340,Technical Support,Technical Support,0.997482
+11354,Returns and Exchanges,Returns and Exchanges,0.665375
+11368,Technical Support,IT Support,0.617499
+11377,Product Support,Product Support,0.970424
+11381,Returns and Exchanges,Technical Support,0.757593
+11395,Customer Service,Customer Service,0.977248
+11403,Returns and Exchanges,Technical Support,0.826875
+11406,Customer Service,Technical Support,0.865405
+11408,Technical Support,Product Support,0.704976
+11409,Technical Support,Technical Support,0.865956
+11418,Technical Support,Technical Support,0.986016
+11436,Technical Support,Technical Support,0.533513
+11452,Product Support,Customer Service,0.549356
+11454,Technical Support,Technical Support,0.755312
+11481,Customer Service,Customer Service,0.956886
+11524,Product Support,Technical Support,0.920217
+11531,Technical Support,Product Support,0.959097
+11533,Technical Support,Technical Support,0.998904
+11548,Billing and Payments,Billing and Payments,0.99922
+11551,Customer Service,IT Support,0.822378
+11552,Product Support,Product Support,0.969298
+11557,Product Support,Product Support,0.791463
+11572,Technical Support,Technical Support,0.910692
+11592,Product Support,Customer Service,0.324517
+11594,Human Resources,Technical Support,0.761688
+11608,Returns and Exchanges,Technical Support,0.991349
+11609,Billing and Payments,Technical Support,0.69015
+11612,Returns and Exchanges,Returns and Exchanges,0.56791
+11613,Service Outages and Maintenance,Service Outages and Maintenance,0.994631
+11614,Technical Support,Technical Support,0.817605
+11617,Product Support,Product Support,0.9539
+11621,IT Support,IT Support,0.995905
+11627,Returns and Exchanges,Technical Support,0.930512
+11631,Customer Service,Customer Service,0.852612
+11634,Technical Support,Returns and Exchanges,0.525293
+11640,Customer Service,Customer Service,0.970673
+11641,Technical Support,Technical Support,0.385327
+11645,Billing and Payments,Billing and Payments,0.990853
+11650,Technical Support,Technical Support,0.672182
+11666,Service Outages and Maintenance,Service Outages and Maintenance,0.99829
+11675,Technical Support,Technical Support,0.94771
+11677,Technical Support,Product Support,0.809363
+11683,Human Resources,Human Resources,0.460232
+11698,Technical Support,IT Support,0.922497
+11701,IT Support,IT Support,0.951829
+11707,Customer Service,IT Support,0.988369
+11709,Billing and Payments,Billing and Payments,0.999333
+11714,Service Outages and Maintenance,Service Outages and Maintenance,0.993217
+11715,Technical Support,Product Support,0.986465
+11726,Billing and Payments,Billing and Payments,0.9993
+11732,Product Support,Customer Service,0.782157
+11763,Technical Support,Technical Support,0.85807
+11765,Technical Support,IT Support,0.864046
+11777,IT Support,Product Support,0.470653
+11821,Product Support,Product Support,0.973856
+11825,Product Support,Technical Support,0.998059
+11827,Product Support,Product Support,0.861358
+11843,Technical Support,Product Support,0.856855
+11852,IT Support,IT Support,0.975327
+11859,Product Support,Product Support,0.965725
+11864,General Inquiry,Customer Service,0.988886
+11873,Sales and Pre-Sales,Billing and Payments,0.808265
+11891,Customer Service,Technical Support,0.930012
+11895,Technical Support,Technical Support,0.993659
+11900,Customer Service,Product Support,0.897092
+11907,Technical Support,Product Support,0.839403
+11939,Technical Support,Technical Support,0.982962
+11952,Customer Service,Billing and Payments,0.970851
+11962,Technical Support,Technical Support,0.961594
+11979,Customer Service,Customer Service,0.970591
+11982,Product Support,Product Support,0.972135
+11984,Technical Support,Technical Support,0.817734
+11985,Returns and Exchanges,Technical Support,0.794068
+12012,Technical Support,Technical Support,0.776163
+12043,Sales and Pre-Sales,Customer Service,0.616319
+12044,IT Support,Technical Support,0.552685
+12047,Product Support,Technical Support,0.497804
+12048,Product Support,Product Support,0.831164
+12060,Technical Support,Technical Support,0.853278
+12065,Customer Service,Customer Service,0.671118
+12080,Technical Support,Technical Support,0.985384
+12092,Customer Service,Technical Support,0.942087
+12104,Product Support,Technical Support,0.913212
+12110,IT Support,IT Support,0.544753
+12111,Billing and Payments,Billing and Payments,0.999191
+12113,Technical Support,Technical Support,0.346227
+12120,Technical Support,Technical Support,0.917964
+12122,Technical Support,IT Support,0.969492
+12152,Technical Support,Technical Support,0.934539
+12164,Product Support,Product Support,0.714107
+12186,Technical Support,IT Support,0.728398
+12209,Customer Service,Technical Support,0.859304
+12219,IT Support,Billing and Payments,0.834632
+12225,IT Support,Billing and Payments,0.29916
+12233,IT Support,Product Support,0.898621
+12237,Product Support,Product Support,0.39522
+12254,Billing and Payments,IT Support,0.612411
+12280,Service Outages and Maintenance,Service Outages and Maintenance,0.998115
+12281,Customer Service,Product Support,0.842714
+12310,Returns and Exchanges,Customer Service,0.421986
+12336,Customer Service,Returns and Exchanges,0.731329
+12339,Product Support,Product Support,0.980971
+12359,Technical Support,Technical Support,0.996265
+12369,Technical Support,Technical Support,0.978057
+12381,Technical Support,Technical Support,0.994775
+12417,IT Support,Technical Support,0.881016
+12424,IT Support,Customer Service,0.622711
+12429,IT Support,Technical Support,0.565212
+12436,Billing and Payments,Customer Service,0.523535
+12439,Service Outages and Maintenance,Service Outages and Maintenance,0.703354
+12443,Product Support,Product Support,0.501616
+12445,Billing and Payments,Billing and Payments,0.999163
+12450,IT Support,Technical Support,0.926671
+12459,Returns and Exchanges,Returns and Exchanges,0.964946
+12465,Product Support,Technical Support,0.912143
+12479,Technical Support,Technical Support,0.554137
+12489,Product Support,Technical Support,0.990239
+12499,Product Support,Technical Support,0.966835
+12505,Billing and Payments,Billing and Payments,0.477012
+12512,Billing and Payments,Billing and Payments,0.87627
+12541,IT Support,Product Support,0.514282
+12558,Sales and Pre-Sales,Customer Service,0.731015
+12563,Technical Support,IT Support,0.382545
+12564,Customer Service,Technical Support,0.992657
+12567,Returns and Exchanges,Returns and Exchanges,0.964094
+12580,Product Support,Sales and Pre-Sales,0.535234
+12582,IT Support,Product Support,0.73719
+12584,Technical Support,Technical Support,0.99325
+12587,Billing and Payments,Returns and Exchanges,0.99339
+12595,Service Outages and Maintenance,Service Outages and Maintenance,0.997374
+12613,IT Support,IT Support,0.989225
+12630,Technical Support,Technical Support,0.984008
+12631,Customer Service,Billing and Payments,0.536357
+12632,Billing and Payments,Billing and Payments,0.999301
+12652,Technical Support,Technical Support,0.944936
+12658,Customer Service,IT Support,0.506173
+12663,Customer Service,Technical Support,0.91575
+12675,Service Outages and Maintenance,Product Support,0.374334
+12692,Technical Support,Technical Support,0.996294
+12699,Sales and Pre-Sales,IT Support,0.725949
+12726,Billing and Payments,Billing and Payments,0.999261
+12735,Technical Support,Service Outages and Maintenance,0.963458
+12766,Returns and Exchanges,Product Support,0.959477
+12793,Returns and Exchanges,Product Support,0.989563
+12794,Sales and Pre-Sales,Customer Service,0.97355
+12810,Customer Service,Technical Support,0.931002
+12815,Billing and Payments,Billing and Payments,0.975435
+12819,Technical Support,Technical Support,0.9641
+12824,Product Support,Returns and Exchanges,0.786365
+12829,Customer Service,Customer Service,0.444138
+12831,Customer Service,Customer Service,0.782419
+12834,Returns and Exchanges,Technical Support,0.591576
+12842,Service Outages and Maintenance,Technical Support,0.971153
+12858,Technical Support,Technical Support,0.964067
+12870,Billing and Payments,Billing and Payments,0.999098
+12880,IT Support,Customer Service,0.554761
+12895,Product Support,Customer Service,0.806668
+12909,Technical Support,Technical Support,0.896088
+12911,Technical Support,Technical Support,0.921594
+13000,Technical Support,Technical Support,0.997805
+13003,Product Support,Product Support,0.903378
+13010,Product Support,IT Support,0.968539
+13017,Billing and Payments,Billing and Payments,0.999219
+13018,Product Support,Customer Service,0.521388
+13021,Service Outages and Maintenance,Service Outages and Maintenance,0.99594
+13025,Billing and Payments,Billing and Payments,0.999205
+13029,Billing and Payments,Billing and Payments,0.998693
+13034,Product Support,Product Support,0.920768
+13035,Product Support,Customer Service,0.542816
+13044,IT Support,IT Support,0.461763
+13047,Technical Support,Technical Support,0.996338
+13067,Product Support,Product Support,0.446984
+13107,Product Support,Customer Service,0.803708
+13121,Returns and Exchanges,Returns and Exchanges,0.997878
+13122,Customer Service,Sales and Pre-Sales,0.561992
+13155,IT Support,Technical Support,0.77424
+13166,Technical Support,Technical Support,0.995058
+13170,Technical Support,Technical Support,0.998337
+13196,Product Support,Customer Service,0.927642
+13201,Product Support,Technical Support,0.998961
+13205,Customer Service,Technical Support,0.898204
+13211,Service Outages and Maintenance,Service Outages and Maintenance,0.994856
+13255,IT Support,Technical Support,0.995777
+13259,IT Support,Technical Support,0.811994
+13286,Product Support,Technical Support,0.609564
+13290,Billing and Payments,Billing and Payments,0.99935
+13300,Service Outages and Maintenance,Technical Support,0.96181
+13314,Technical Support,IT Support,0.918898
+13343,Product Support,Technical Support,0.893822
+13346,Service Outages and Maintenance,Service Outages and Maintenance,0.994479
+13349,Product Support,Technical Support,0.964763
+13358,Technical Support,Technical Support,0.821089
+13372,Technical Support,IT Support,0.830384
+13388,IT Support,Customer Service,0.727278
+13405,Technical Support,Technical Support,0.994574
+13412,Product Support,Product Support,0.99375
+13413,IT Support,IT Support,0.968918
+13418,Returns and Exchanges,Returns and Exchanges,0.774427
+13419,IT Support,Technical Support,0.627443
+13444,Billing and Payments,Billing and Payments,0.999243
+13450,Product Support,Technical Support,0.930228
+13452,Billing and Payments,Billing and Payments,0.999256
+13457,Customer Service,Customer Service,0.848122
+13459,Technical Support,Product Support,0.628041
+13484,Product Support,Product Support,0.973122
+13494,IT Support,Product Support,0.937992
+13502,Technical Support,Technical Support,0.541121
+13508,General Inquiry,Customer Service,0.437603
+13524,Product Support,Product Support,0.463007
+13525,IT Support,Technical Support,0.998022
+13527,IT Support,Technical Support,0.888645
+13545,Billing and Payments,Billing and Payments,0.999236
+13550,Customer Service,IT Support,0.994283
+13554,Technical Support,Customer Service,0.33927
+13570,General Inquiry,General Inquiry,0.962078
+13575,IT Support,Technical Support,0.922578
+13576,Technical Support,Technical Support,0.644507
+13589,IT Support,Technical Support,0.955554
+13606,Product Support,Technical Support,0.818751
+13617,Customer Service,Product Support,0.886409
+13618,IT Support,Technical Support,0.379057
+13623,Service Outages and Maintenance,Service Outages and Maintenance,0.872115
+13628,Returns and Exchanges,Customer Service,0.885086
+13632,IT Support,Technical Support,0.682176
+13635,Customer Service,Product Support,0.906661
+13646,Customer Service,Billing and Payments,0.270106
+13650,Technical Support,Technical Support,0.977413
+13657,Customer Service,Customer Service,0.58922
+13661,Technical Support,Technical Support,0.914489
+13664,Customer Service,Product Support,0.881225
+13678,Sales and Pre-Sales,IT Support,0.897325
+13711,Technical Support,Technical Support,0.94024
+13715,Technical Support,Technical Support,0.973216
+13721,Technical Support,Technical Support,0.987794
+13733,Technical Support,Product Support,0.910875
+13758,Billing and Payments,Billing and Payments,0.997568
+13768,Product Support,IT Support,0.945053
+13783,Returns and Exchanges,Product Support,0.990783
+13800,Technical Support,Technical Support,0.918974
+13803,Billing and Payments,Billing and Payments,0.999063
+13807,Technical Support,Technical Support,0.412176
+13813,Technical Support,Technical Support,0.909393
+13825,Customer Service,Product Support,0.605157
+13828,Technical Support,Technical Support,0.998205
+13834,Customer Service,Technical Support,0.750564
+13849,Technical Support,Technical Support,0.978542
+13854,Technical Support,Product Support,0.992331
+13857,Technical Support,Technical Support,0.908084
+13874,Customer Service,IT Support,0.385827
+13905,Customer Service,Customer Service,0.953245
+13908,Technical Support,Technical Support,0.998224
+13919,Product Support,Technical Support,0.424393
+13920,Billing and Payments,Billing and Payments,0.99935
+13936,Technical Support,Product Support,0.754362
+13938,Product Support,Returns and Exchanges,0.697235
+13939,Technical Support,Technical Support,0.998365
+13947,Billing and Payments,Customer Service,0.884699
+13952,Service Outages and Maintenance,Service Outages and Maintenance,0.969811
+13960,IT Support,Technical Support,0.759355
+13977,Technical Support,Technical Support,0.869331
+13980,IT Support,Technical Support,0.681245
+13999,Billing and Payments,Billing and Payments,0.399586
+14002,IT Support,IT Support,0.648757
+14012,IT Support,General Inquiry,0.301296
+14027,Product Support,Product Support,0.977497
+14035,Technical Support,Technical Support,0.990515
+14039,IT Support,Billing and Payments,0.318618
+14043,Product Support,Product Support,0.965696
+14046,Billing and Payments,Product Support,0.694376
+14049,IT Support,Returns and Exchanges,0.511098
+14059,Product Support,Product Support,0.966027
+14062,Returns and Exchanges,Technical Support,0.693934
+14067,Product Support,Product Support,0.98804
+14072,IT Support,IT Support,0.86003
+14088,General Inquiry,Customer Service,0.600079
+14093,Product Support,Product Support,0.886402
+14116,Service Outages and Maintenance,Service Outages and Maintenance,0.998445
+14140,IT Support,Technical Support,0.65698
+14141,Customer Service,Technical Support,0.748141
+14145,Human Resources,Product Support,0.947305
+14196,Technical Support,Technical Support,0.949714
+14199,Technical Support,Customer Service,0.361596
+14202,Technical Support,IT Support,0.834143
+14212,IT Support,Product Support,0.564367
+14219,Returns and Exchanges,Returns and Exchanges,0.952051
+14253,Technical Support,Technical Support,0.98517
+14254,Customer Service,Customer Service,0.992211
+14255,Billing and Payments,Billing and Payments,0.999303
+14294,Technical Support,Technical Support,0.953828
+14302,Product Support,Billing and Payments,0.845802
+14310,IT Support,IT Support,0.836781
+14316,Service Outages and Maintenance,Service Outages and Maintenance,0.92282
+14320,Product Support,IT Support,0.707091
+14322,Technical Support,Customer Service,0.468959
+14339,Product Support,Technical Support,0.959615
+14376,General Inquiry,General Inquiry,0.536942
+14392,Returns and Exchanges,Returns and Exchanges,0.993437
+14395,Billing and Payments,Billing and Payments,0.999047
+14398,Technical Support,Billing and Payments,0.890673
+14425,Billing and Payments,Technical Support,0.397027
+14427,Billing and Payments,Billing and Payments,0.99928
+14450,Product Support,Sales and Pre-Sales,0.570826
+14452,Product Support,Product Support,0.986964
+14453,Service Outages and Maintenance,IT Support,0.742848
+14455,Product Support,Technical Support,0.38666
+14508,Product Support,Product Support,0.990438
+14522,Technical Support,Product Support,0.794054
+14532,Technical Support,Technical Support,0.848712
+14534,Service Outages and Maintenance,Service Outages and Maintenance,0.997337
+14544,IT Support,Technical Support,0.464295
+14547,Product Support,Technical Support,0.591087
+14555,Service Outages and Maintenance,Service Outages and Maintenance,0.552528
+14605,Product Support,Customer Service,0.502189
+14619,Billing and Payments,Billing and Payments,0.989604
+14632,Product Support,Technical Support,0.678992
+14636,Returns and Exchanges,IT Support,0.389719
+14646,Product Support,Product Support,0.608737
+14665,Customer Service,Technical Support,0.628118
+14680,Customer Service,Customer Service,0.860688
+14695,Billing and Payments,Technical Support,0.519958
+14711,Customer Service,Customer Service,0.738372
+14728,Returns and Exchanges,Returns and Exchanges,0.914028
+14730,IT Support,Technical Support,0.945869
+14731,Service Outages and Maintenance,Product Support,0.923805
+14738,IT Support,Technical Support,0.995207
+14742,Returns and Exchanges,Technical Support,0.775025
+14790,Product Support,Product Support,0.953489
+14799,Product Support,Product Support,0.957042
+14801,Billing and Payments,Technical Support,0.853265
+14805,Product Support,Technical Support,0.997087
+14812,Billing and Payments,Billing and Payments,0.51567
+14814,IT Support,Customer Service,0.967101
+14815,Technical Support,Product Support,0.638418
+14825,Customer Service,Product Support,0.743414
+14842,Technical Support,Technical Support,0.997593
+14856,IT Support,Technical Support,0.993267
+14889,Billing and Payments,Billing and Payments,0.733694
+14898,Technical Support,Technical Support,0.764426
+14915,Product Support,Product Support,0.992657
+14921,Billing and Payments,Billing and Payments,0.395793
+14932,Sales and Pre-Sales,Sales and Pre-Sales,0.739024
+14934,Customer Service,Product Support,0.388202
+14945,Customer Service,Customer Service,0.870549
+14948,IT Support,Technical Support,0.828907
+14962,Returns and Exchanges,Returns and Exchanges,0.728703
+14963,Technical Support,Customer Service,0.742564
+14967,IT Support,IT Support,0.890065
+14978,Customer Service,Product Support,0.468581
+15003,Technical Support,Technical Support,0.998654
+15034,Technical Support,Technical Support,0.841424
+15039,Billing and Payments,Product Support,0.510261
+15043,Customer Service,Product Support,0.977373
+15068,Product Support,Billing and Payments,0.701136
+15088,Technical Support,Technical Support,0.975964
+15094,Technical Support,Technical Support,0.997255
+15161,Technical Support,Technical Support,0.974417
+15177,Billing and Payments,Customer Service,0.541779
+15211,Product Support,Returns and Exchanges,0.575104
+15212,Billing and Payments,Billing and Payments,0.99903
+15234,Technical Support,Technical Support,0.986038
+15248,Product Support,Service Outages and Maintenance,0.9843
+15261,Product Support,Product Support,0.751243
+15271,Technical Support,Technical Support,0.994022
+15272,Technical Support,Product Support,0.637585
+15290,Customer Service,Returns and Exchanges,0.507179
+15299,Technical Support,Technical Support,0.643079
+15309,Technical Support,IT Support,0.925585
+15313,Customer Service,Product Support,0.856877
+15318,Product Support,Product Support,0.797521
+15320,Customer Service,Customer Service,0.826318
+15361,Technical Support,Technical Support,0.983619
+15368,Billing and Payments,Billing and Payments,0.999384
+15376,Technical Support,Technical Support,0.988133
+15382,Returns and Exchanges,Technical Support,0.86259
+15399,Billing and Payments,Product Support,0.698931
+15402,IT Support,Product Support,0.442219
+15425,Technical Support,Technical Support,0.998785
+15436,Product Support,Customer Service,0.668365
+15444,Returns and Exchanges,Customer Service,0.899931
+15445,IT Support,Product Support,0.90292
+15459,Technical Support,Technical Support,0.934961
+15460,Product Support,Technical Support,0.991398
+15464,Returns and Exchanges,Returns and Exchanges,0.990952
+15466,IT Support,Technical Support,0.63927
+15485,Product Support,Returns and Exchanges,0.918603
+15488,Technical Support,Product Support,0.603903
+15491,Returns and Exchanges,Technical Support,0.986322
+15499,Customer Service,Product Support,0.995191
+15502,Technical Support,Technical Support,0.997522
+15540,Product Support,Technical Support,0.693604
+15543,IT Support,IT Support,0.989373
+15553,Technical Support,Product Support,0.959537
+15568,Technical Support,Technical Support,0.99551
+15582,Billing and Payments,Billing and Payments,0.993567
+15593,Customer Service,Customer Service,0.951042
+15611,IT Support,Technical Support,0.998941
+15630,Returns and Exchanges,Returns and Exchanges,0.766573
+15632,Technical Support,Technical Support,0.994556
+15635,IT Support,Product Support,0.955202
+15651,IT Support,Technical Support,0.984621
+15653,Sales and Pre-Sales,Customer Service,0.711292
+15655,Technical Support,Technical Support,0.997464
+15659,Technical Support,Technical Support,0.930432
+15663,Human Resources,Customer Service,0.558585
+15671,Product Support,Product Support,0.510006
+15679,IT Support,IT Support,0.917383
+15683,Technical Support,Technical Support,0.985014
+15697,Returns and Exchanges,Returns and Exchanges,0.738695
+15719,IT Support,IT Support,0.947674
+15729,Sales and Pre-Sales,Service Outages and Maintenance,0.563387
+15754,Customer Service,Product Support,0.422643
+15756,Technical Support,Technical Support,0.4664
+15782,Product Support,Returns and Exchanges,0.477254
+15785,Customer Service,Technical Support,0.856405
+15797,Customer Service,Billing and Payments,0.491773
+15800,Product Support,Technical Support,0.892889
+15808,Technical Support,Technical Support,0.970833
+15828,Billing and Payments,Billing and Payments,0.999344
+15843,Returns and Exchanges,Service Outages and Maintenance,0.895617
+15858,Technical Support,Technical Support,0.893246
+15873,Technical Support,Technical Support,0.967882
+15886,Technical Support,Technical Support,0.985106
+15893,Customer Service,Technical Support,0.993636
+15915,Technical Support,Product Support,0.659081
+15923,Technical Support,Product Support,0.810986
+15956,Customer Service,Customer Service,0.986504
+15961,Customer Service,Product Support,0.735541
+15965,Technical Support,Sales and Pre-Sales,0.41934
+15967,Technical Support,Technical Support,0.967162
+15977,Technical Support,Technical Support,0.646379
+15982,Technical Support,Product Support,0.962384
+15991,IT Support,IT Support,0.958773
+15995,Product Support,Product Support,0.995379
+15998,Billing and Payments,Billing and Payments,0.99923
+16022,Customer Service,Customer Service,0.816372
+16023,Service Outages and Maintenance,Service Outages and Maintenance,0.976339
+16026,Technical Support,Technical Support,0.901365
+16027,Product Support,Product Support,0.857424
+16033,General Inquiry,General Inquiry,0.80843
+16053,Billing and Payments,Billing and Payments,0.998772
+16065,Technical Support,Technical Support,0.654463
+16079,Service Outages and Maintenance,Service Outages and Maintenance,0.324394
+16089,Product Support,Product Support,0.925112
+16122,Technical Support,Sales and Pre-Sales,0.465492
+16124,Product Support,Product Support,0.995096
+16139,Customer Service,Customer Service,0.832528
+16152,Product Support,Customer Service,0.818115
+16156,Sales and Pre-Sales,Technical Support,0.822193
+16224,Product Support,Product Support,0.885789
+16226,Technical Support,Technical Support,0.98579
+16248,Returns and Exchanges,Returns and Exchanges,0.998232
+16255,Technical Support,Technical Support,0.913165
+16257,IT Support,IT Support,0.992779
+16268,Product Support,Technical Support,0.983635
+16279,Technical Support,Technical Support,0.990545
+16280,Customer Service,Customer Service,0.768247
+16304,Technical Support,Technical Support,0.997275
+16306,Technical Support,Technical Support,0.989752
+16337,Customer Service,Billing and Payments,0.644039
+16341,Technical Support,Technical Support,0.990878
+16350,Billing and Payments,Billing and Payments,0.999139
+16366,Technical Support,Technical Support,0.670724
+16384,Product Support,Technical Support,0.914187
+16406,Technical Support,Technical Support,0.999095
+16415,Product Support,Returns and Exchanges,0.594661
+16434,IT Support,IT Support,0.993295
+16443,Product Support,Technical Support,0.775309
+16456,Billing and Payments,Billing and Payments,0.999333
+16457,Customer Service,Returns and Exchanges,0.454664
+16479,Technical Support,Technical Support,0.99329
+16486,Product Support,Technical Support,0.550209
+16507,IT Support,Product Support,0.845283
+16526,IT Support,Product Support,0.658456
+16536,IT Support,IT Support,0.7201
+16557,IT Support,Technical Support,0.849785
+16561,Technical Support,Technical Support,0.747462
+16568,Technical Support,Technical Support,0.916516
+16572,Technical Support,Technical Support,0.470819
+16603,Product Support,Billing and Payments,0.877053
+16625,Customer Service,Product Support,0.506151
+16650,Customer Service,Technical Support,0.910075
+16653,IT Support,IT Support,0.916778
+16655,Technical Support,Billing and Payments,0.651994
+16657,Product Support,Product Support,0.936025
+16716,Customer Service,IT Support,0.889976
+16777,IT Support,IT Support,0.884805
+16786,Customer Service,Product Support,0.980911
+16788,Customer Service,Technical Support,0.829997
+16791,IT Support,Technical Support,0.45363
+16797,Customer Service,Billing and Payments,0.545257
+16822,Customer Service,Customer Service,0.732405
+16833,Technical Support,General Inquiry,0.572143
+16840,Returns and Exchanges,Customer Service,0.755745
+16862,Product Support,Product Support,0.972079
+16872,Customer Service,Customer Service,0.580996
+16888,Billing and Payments,Billing and Payments,0.941525
+16910,Product Support,Technical Support,0.864691
+16914,Human Resources,Human Resources,0.99354
+16933,Customer Service,Customer Service,0.890862
+16951,Technical Support,Technical Support,0.949798
+16965,Technical Support,Technical Support,0.992001
+16974,Technical Support,Technical Support,0.973153
+16976,IT Support,Customer Service,0.430104
+16978,Billing and Payments,Billing and Payments,0.998752
+16982,Customer Service,Customer Service,0.980407
+16985,Technical Support,Technical Support,0.983895
+16992,Customer Service,Product Support,0.618198
+16994,Service Outages and Maintenance,Service Outages and Maintenance,0.961049
+17013,Sales and Pre-Sales,Sales and Pre-Sales,0.827451
+17014,Customer Service,Customer Service,0.698076
+17031,Product Support,Product Support,0.991947
+17069,IT Support,Technical Support,0.691609
+17070,Billing and Payments,Billing and Payments,0.871111
+17096,Customer Service,Customer Service,0.61784
+17098,Sales and Pre-Sales,Sales and Pre-Sales,0.831016
+17100,Product Support,Returns and Exchanges,0.879598
+17108,Technical Support,Technical Support,0.888787
+17112,IT Support,IT Support,0.970112
+17123,Customer Service,Technical Support,0.379348
+17129,Human Resources,Product Support,0.963933
+17136,Sales and Pre-Sales,Technical Support,0.660949
+17140,Product Support,Customer Service,0.493168
+17149,Technical Support,Technical Support,0.996672
+17166,Technical Support,Technical Support,0.995317
+17167,Product Support,Product Support,0.29877
+17171,Billing and Payments,Customer Service,0.479535
+17191,Technical Support,Technical Support,0.768001
+17201,Technical Support,Customer Service,0.936596
+17204,Technical Support,Technical Support,0.987792
+17217,Returns and Exchanges,Customer Service,0.412962
+17221,Customer Service,Technical Support,0.989358
+17229,Billing and Payments,Billing and Payments,0.912187
+17233,Product Support,Product Support,0.976263
+17236,Billing and Payments,Billing and Payments,0.808661
+17247,Technical Support,Technical Support,0.915939
+17253,Technical Support,IT Support,0.530647
+17262,Technical Support,Technical Support,0.75899
+17263,IT Support,Technical Support,0.912661
+17267,Customer Service,Product Support,0.969013
+17268,IT Support,Technical Support,0.831072
+17271,Human Resources,Human Resources,0.979738
+17273,Product Support,Product Support,0.990751
+17292,Technical Support,Technical Support,0.998687
+17302,Service Outages and Maintenance,Product Support,0.645993
+17303,Technical Support,Technical Support,0.998376
+17318,Returns and Exchanges,Returns and Exchanges,0.716595
+17332,Technical Support,Technical Support,0.951657
+17333,Sales and Pre-Sales,General Inquiry,0.447449
+17342,Service Outages and Maintenance,Service Outages and Maintenance,0.994386
+17343,Technical Support,Technical Support,0.746365
+17367,Product Support,Technical Support,0.689102
+17369,Customer Service,Human Resources,0.587084
+17370,Human Resources,Customer Service,0.556789
+17375,Sales and Pre-Sales,Sales and Pre-Sales,0.935441
+17393,Customer Service,Technical Support,0.46651
+17398,Technical Support,IT Support,0.824259
+17418,Returns and Exchanges,Returns and Exchanges,0.940493
+17434,Sales and Pre-Sales,Product Support,0.973247
+17498,Product Support,Product Support,0.51356
+17505,IT Support,Technical Support,0.983223
+17534,Product Support,Technical Support,0.873416
+17537,Billing and Payments,Product Support,0.626746
+17557,Customer Service,Customer Service,0.380453
+17611,Customer Service,IT Support,0.524755
+17619,Technical Support,Technical Support,0.955137
+17620,Sales and Pre-Sales,Sales and Pre-Sales,0.63378
+17624,Technical Support,Technical Support,0.879589
+17625,Technical Support,Technical Support,0.912795
+17635,Service Outages and Maintenance,Customer Service,0.744854
+17641,Billing and Payments,Sales and Pre-Sales,0.967412
+17648,Billing and Payments,Billing and Payments,0.999019
+17662,Product Support,Product Support,0.991056
+17675,Technical Support,Technical Support,0.987508
+17679,Customer Service,Technical Support,0.998216
+17696,IT Support,Technical Support,0.969947
+17697,Customer Service,Customer Service,0.341647
+17701,Returns and Exchanges,Returns and Exchanges,0.703162
+17703,Technical Support,Technical Support,0.983617
+17707,IT Support,Technical Support,0.979009
+17711,Technical Support,Human Resources,0.353755
+17724,Customer Service,Customer Service,0.492797
+17732,Technical Support,Customer Service,0.955803
+17734,Technical Support,Product Support,0.818374
+17768,Technical Support,Product Support,0.887395
+17772,IT Support,IT Support,0.988533
+17784,IT Support,IT Support,0.994413
+17804,Product Support,Product Support,0.560601
+17814,Product Support,Product Support,0.783547
+17828,Returns and Exchanges,Product Support,0.993403
+17854,Product Support,IT Support,0.833703
+17866,Customer Service,Technical Support,0.707834
+17880,Customer Service,Technical Support,0.99628
+17886,Technical Support,Technical Support,0.319201
+17905,Human Resources,Technical Support,0.590791
+17912,Technical Support,Technical Support,0.992
+17927,Technical Support,Technical Support,0.99823
+17950,Product Support,Returns and Exchanges,0.396565
+17972,Technical Support,Technical Support,0.947836
+17984,Product Support,Customer Service,0.388111
+18010,Product Support,Billing and Payments,0.715037
+18017,Technical Support,IT Support,0.880397
+18025,Technical Support,Technical Support,0.942648
+18037,Billing and Payments,Customer Service,0.390142
+18041,Customer Service,Returns and Exchanges,0.406437
+18048,Billing and Payments,Billing and Payments,0.999229
+18065,IT Support,Technical Support,0.990382
+18073,Technical Support,Technical Support,0.468535
+18089,Technical Support,Technical Support,0.738837
+18091,Billing and Payments,Billing and Payments,0.99932
+18093,Customer Service,Product Support,0.649572
+18098,Technical Support,Technical Support,0.961313
+18132,Product Support,Product Support,0.838865
+18140,Product Support,Technical Support,0.362202
+18151,Product Support,IT Support,0.519748
+18152,IT Support,IT Support,0.993432
+18162,Technical Support,Technical Support,0.969018
+18163,Product Support,Product Support,0.607366
+18206,Technical Support,Technical Support,0.936397
+18211,Product Support,Technical Support,0.992079
+18213,Service Outages and Maintenance,Service Outages and Maintenance,0.825976
+18225,Customer Service,Technical Support,0.62066
+18238,Product Support,Product Support,0.979828
+18264,IT Support,IT Support,0.98494
+18284,Customer Service,Billing and Payments,0.590111
+18289,Customer Service,Customer Service,0.959463
+18310,Returns and Exchanges,Returns and Exchanges,0.948484
+18316,Billing and Payments,Billing and Payments,0.96826
+18322,Product Support,Product Support,0.94917
+18323,Billing and Payments,Billing and Payments,0.46056
+18335,Technical Support,Service Outages and Maintenance,0.866337
+18344,Returns and Exchanges,Returns and Exchanges,0.997782
+18350,IT Support,IT Support,0.467978
+18354,Customer Service,Technical Support,0.987729
+18356,Returns and Exchanges,Product Support,0.674742
+18361,Technical Support,Technical Support,0.982233
+18366,Product Support,Product Support,0.855537
+18377,Technical Support,IT Support,0.56023
+18379,Technical Support,Technical Support,0.998501
+18385,Billing and Payments,Billing and Payments,0.999342
+18386,Technical Support,Billing and Payments,0.818133
+18394,Technical Support,Technical Support,0.996124
+18398,Returns and Exchanges,Returns and Exchanges,0.574213
+18417,Technical Support,Technical Support,0.992326
+18428,Technical Support,Product Support,0.96168
+18432,Technical Support,Technical Support,0.842679
+18442,Technical Support,IT Support,0.990044
+18467,Technical Support,Customer Service,0.948779
+18478,Technical Support,Technical Support,0.996971
+18484,IT Support,IT Support,0.965978
+18487,Product Support,Product Support,0.977432
+18493,Sales and Pre-Sales,Technical Support,0.461596
+18495,Technical Support,Technical Support,0.483956
+18497,Technical Support,Technical Support,0.567698
+18512,Technical Support,Technical Support,0.996632
+18518,Technical Support,Technical Support,0.933581
+18533,Customer Service,Technical Support,0.792502
+18536,Product Support,General Inquiry,0.569638
+18546,IT Support,Product Support,0.911347
+18562,Technical Support,Product Support,0.995777
+18611,Billing and Payments,Billing and Payments,0.998737
+18619,Billing and Payments,Billing and Payments,0.999102
+18648,Technical Support,Technical Support,0.90572
+18675,Product Support,Technical Support,0.648183
+18676,IT Support,IT Support,0.626818
+18690,IT Support,Product Support,0.933747
+18696,Product Support,Product Support,0.846568
+18717,Sales and Pre-Sales,Sales and Pre-Sales,0.813988
+18724,Product Support,Technical Support,0.814358
+18726,Product Support,Product Support,0.432129
+18765,Billing and Payments,Billing and Payments,0.999266
+18773,Technical Support,Technical Support,0.945844
+18774,Billing and Payments,Technical Support,0.790003
+18775,Customer Service,Technical Support,0.462284
+18779,Service Outages and Maintenance,Service Outages and Maintenance,0.994049
+18785,Product Support,Technical Support,0.962687
+18808,Billing and Payments,Billing and Payments,0.983501
+18819,Technical Support,Product Support,0.756716
+18820,Product Support,IT Support,0.864673
+18825,Technical Support,Technical Support,0.597974
+18826,Sales and Pre-Sales,Sales and Pre-Sales,0.888579
+18836,Technical Support,Technical Support,0.997346
+18838,Technical Support,Technical Support,0.936256
+18849,IT Support,Billing and Payments,0.601295
+18854,Customer Service,Technical Support,0.953228
+18865,General Inquiry,Product Support,0.562508
+18872,Technical Support,Technical Support,0.871193
+18876,Technical Support,Technical Support,0.740333
+18882,Sales and Pre-Sales,Returns and Exchanges,0.321113
+18890,Billing and Payments,Billing and Payments,0.999276
+18926,Human Resources,Technical Support,0.601
+18935,Service Outages and Maintenance,Service Outages and Maintenance,0.99676
+18946,Technical Support,Technical Support,0.948196
+18982,Customer Service,Customer Service,0.833055
+18986,IT Support,Technical Support,0.564938
+19000,Technical Support,Technical Support,0.994534
+19036,Product Support,Product Support,0.959032
+19058,Technical Support,Technical Support,0.864102
+19060,Human Resources,Human Resources,0.996017
+19090,Technical Support,Technical Support,0.974677
+19092,Technical Support,Technical Support,0.996648
+19111,Customer Service,Technical Support,0.589049
+19139,IT Support,Technical Support,0.809344
+19183,General Inquiry,Technical Support,0.894513
+19189,Billing and Payments,Billing and Payments,0.998998
+19190,Product Support,Product Support,0.988432
+19196,Service Outages and Maintenance,Service Outages and Maintenance,0.984095
+19200,Customer Service,Technical Support,0.890911
+19202,Product Support,Product Support,0.698809
+19252,Returns and Exchanges,Customer Service,0.350339
+19271,Billing and Payments,Billing and Payments,0.999225
+19273,Technical Support,Technical Support,0.938835
+19283,Technical Support,Technical Support,0.952262
+19285,Returns and Exchanges,Returns and Exchanges,0.581951
+19286,Human Resources,Product Support,0.652316
+19291,Customer Service,Billing and Payments,0.727822
+19293,Service Outages and Maintenance,Technical Support,0.735491
+19295,Returns and Exchanges,IT Support,0.825584
+19332,Technical Support,Technical Support,0.996917
+19337,Product Support,Product Support,0.509663
+19356,Billing and Payments,Billing and Payments,0.999239
+19392,Technical Support,Technical Support,0.996496
+19401,Customer Service,Technical Support,0.823512
+19404,Product Support,Product Support,0.997285
+19418,Returns and Exchanges,Technical Support,0.985988
+19427,Customer Service,Customer Service,0.952423
+19435,Service Outages and Maintenance,Product Support,0.889506
+19499,Customer Service,Technical Support,0.887215
+19508,Human Resources,Product Support,0.817222
+19520,IT Support,Technical Support,0.991967
+19550,Product Support,Product Support,0.990621
+19551,Technical Support,Product Support,0.946481
+19553,Billing and Payments,Billing and Payments,0.999385
+19554,Billing and Payments,Billing and Payments,0.999364
+19560,IT Support,IT Support,0.787454
+19564,Billing and Payments,Billing and Payments,0.999261
+19567,Sales and Pre-Sales,Technical Support,0.61318
+19568,Technical Support,Technical Support,0.907434
+19570,IT Support,IT Support,0.956472
+19611,Technical Support,General Inquiry,0.553959
+19625,Human Resources,Technical Support,0.933252
+19644,Product Support,Customer Service,0.329392
+19689,Returns and Exchanges,Returns and Exchanges,0.997982
+19695,Billing and Payments,Customer Service,0.370632
+19700,Technical Support,Technical Support,0.404119
+19718,Human Resources,Technical Support,0.761168
+19732,Customer Service,Customer Service,0.857964
+19743,Returns and Exchanges,IT Support,0.73696
+19745,Billing and Payments,Billing and Payments,0.843485
+19749,IT Support,IT Support,0.995082
+19786,Customer Service,Technical Support,0.802922
+19790,Billing and Payments,Billing and Payments,0.650016
+19803,Billing and Payments,Billing and Payments,0.999324
+19822,Technical Support,IT Support,0.959106
+19845,Product Support,Product Support,0.97023
+19856,Customer Service,Product Support,0.983135
+19860,Technical Support,Technical Support,0.99549
+19864,Returns and Exchanges,Customer Service,0.652953
+19897,Product Support,Product Support,0.944344
+19913,Customer Service,IT Support,0.846981
+19920,Technical Support,Technical Support,0.857196
+19921,Technical Support,Technical Support,0.997959
+19922,IT Support,IT Support,0.994208
+19924,Billing and Payments,Billing and Payments,0.998987
+19946,Technical Support,Technical Support,0.997068
+19950,Technical Support,Technical Support,0.721759
+19954,Product Support,Product Support,0.975696
+19980,Technical Support,Technical Support,0.997988
+19985,Product Support,Billing and Payments,0.578207
+19986,Technical Support,Technical Support,0.971655
+20001,Customer Service,Product Support,0.653987
+20005,Technical Support,Technical Support,0.904777
+20020,Customer Service,Returns and Exchanges,0.544292
+20023,IT Support,Technical Support,0.997992
+20025,Technical Support,Technical Support,0.994936
+20032,Product Support,Product Support,0.937936
+20039,Product Support,Product Support,0.94819
+20051,Product Support,Returns and Exchanges,0.797776
+20056,Technical Support,Product Support,0.683672
+20069,Product Support,Product Support,0.879789
+20081,Product Support,Product Support,0.886505
+20097,Customer Service,Customer Service,0.902406
+20105,Billing and Payments,Billing and Payments,0.999353
+20107,Product Support,General Inquiry,0.441516
+20122,Technical Support,Technical Support,0.99856
+20127,Customer Service,Customer Service,0.863824
+20135,Technical Support,Technical Support,0.999092
+20142,Returns and Exchanges,Returns and Exchanges,0.992137
+20161,Technical Support,Technical Support,0.688947
+20173,Product Support,Technical Support,0.994683
+20178,Customer Service,Technical Support,0.877103
+20188,Technical Support,Technical Support,0.997059
+20191,Billing and Payments,Billing and Payments,0.604957
+20196,Billing and Payments,Technical Support,0.636813
+20227,Technical Support,IT Support,0.81605
+20305,Customer Service,Returns and Exchanges,0.723078
+20312,IT Support,Customer Service,0.47655
+20320,Product Support,Returns and Exchanges,0.342679
+20345,Human Resources,Customer Service,0.419542
+20387,Billing and Payments,Technical Support,0.700125
+20410,Product Support,Returns and Exchanges,0.481647
+20457,Technical Support,Technical Support,0.512639
+20479,Customer Service,Customer Service,0.836323
+20494,Technical Support,Technical Support,0.886156
+20501,Billing and Payments,Billing and Payments,0.983206
+20506,Customer Service,Product Support,0.734307
+20540,Technical Support,Technical Support,0.995529
+20570,Product Support,Customer Service,0.942587
+20574,Customer Service,Technical Support,0.937661
+20577,Customer Service,Product Support,0.570652
+20584,Billing and Payments,Billing and Payments,0.999265
+20598,Technical Support,Technical Support,0.590693
+20602,Service Outages and Maintenance,Service Outages and Maintenance,0.994662
+20606,Technical Support,Technical Support,0.999408
+20608,Customer Service,Customer Service,0.450379
+20612,General Inquiry,Technical Support,0.652167
+20620,Billing and Payments,Billing and Payments,0.990302
+20621,Technical Support,IT Support,0.908921
+20622,Technical Support,Customer Service,0.351237
+20623,Product Support,Product Support,0.841884
+20660,Product Support,Technical Support,0.99698
+20671,Product Support,Product Support,0.487789
+20687,Technical Support,Service Outages and Maintenance,0.611779
+20695,Product Support,Technical Support,0.822481
+20699,Technical Support,Product Support,0.49139
+20707,Customer Service,Customer Service,0.984723
+20714,Billing and Payments,Billing and Payments,0.999246
+20730,Product Support,Product Support,0.829625
+20766,Technical Support,Customer Service,0.645228
+20787,Product Support,Technical Support,0.552761
+20788,Technical Support,Technical Support,0.9266
+20791,Technical Support,Technical Support,0.907953
+20806,Technical Support,Product Support,0.478222
+20810,IT Support,Technical Support,0.967086
+20819,Returns and Exchanges,Customer Service,0.918737
+20844,Technical Support,Technical Support,0.994279
+20850,Technical Support,Technical Support,0.994557
+20855,Customer Service,Customer Service,0.950659
+20866,IT Support,IT Support,0.613364
+20894,Product Support,Product Support,0.973415
+20899,Customer Service,Technical Support,0.995715
+20916,Technical Support,Technical Support,0.905802
+20938,Technical Support,Technical Support,0.945743
+20957,Product Support,Product Support,0.709835
+20961,Product Support,Product Support,0.921813
+20969,Returns and Exchanges,Customer Service,0.393423
+20975,Customer Service,Product Support,0.906212
+20978,Billing and Payments,Billing and Payments,0.999239
+20981,Human Resources,Product Support,0.729829
+20984,General Inquiry,Product Support,0.966042
+20985,Customer Service,IT Support,0.61823
+20994,Customer Service,Technical Support,0.973957
+21014,Product Support,Product Support,0.88516
+21038,Human Resources,Product Support,0.700908
+21043,Technical Support,Technical Support,0.960486
+21046,Billing and Payments,Billing and Payments,0.99436
+21081,Product Support,Technical Support,0.960345
+21082,Billing and Payments,Billing and Payments,0.999383
+21090,Product Support,IT Support,0.596956
+21107,Sales and Pre-Sales,Sales and Pre-Sales,0.855229
+21113,Product Support,Customer Service,0.642232
+21118,Customer Service,Technical Support,0.979532
+21139,Technical Support,Technical Support,0.853808
+21182,Technical Support,IT Support,0.497294
+21193,Billing and Payments,Billing and Payments,0.999165
+21204,Technical Support,Technical Support,0.953099
+21214,Technical Support,Technical Support,0.991905
+21220,IT Support,IT Support,0.890115
+21230,Billing and Payments,Billing and Payments,0.999366
+21261,Billing and Payments,Billing and Payments,0.999241
+21263,IT Support,IT Support,0.678208
+21273,Technical Support,Technical Support,0.993578
+21278,Product Support,Technical Support,0.492477
+21287,Returns and Exchanges,Billing and Payments,0.963922
+21339,Returns and Exchanges,Customer Service,0.62507
+21352,Technical Support,IT Support,0.667755
+21359,Product Support,Product Support,0.991764
+21379,IT Support,IT Support,0.944961
+21402,Technical Support,Technical Support,0.959636
+21406,Product Support,Technical Support,0.880119
+21429,Technical Support,Technical Support,0.68403
+21439,Technical Support,Technical Support,0.996665
+21489,Technical Support,Technical Support,0.99352
+21501,Customer Service,Technical Support,0.997561
+21528,Service Outages and Maintenance,Service Outages and Maintenance,0.969322
+21541,Technical Support,Technical Support,0.963929
+21543,Billing and Payments,Returns and Exchanges,0.996386
+21550,Technical Support,Product Support,0.729577
+21576,Technical Support,Technical Support,0.860811
+21580,Customer Service,Technical Support,0.952683
+21583,Customer Service,Product Support,0.450626
+21584,Technical Support,Technical Support,0.971696
+21587,Billing and Payments,Billing and Payments,0.999307
+21593,Customer Service,Customer Service,0.960711
+21614,Product Support,Product Support,0.916114
+21631,Sales and Pre-Sales,Sales and Pre-Sales,0.888317
+21649,Technical Support,Technical Support,0.864156
+21650,Returns and Exchanges,Customer Service,0.513293
+21654,Technical Support,Product Support,0.918486
+21668,Customer Service,Customer Service,0.950263
+21683,Product Support,IT Support,0.675753
+21691,Sales and Pre-Sales,Customer Service,0.357331
+21696,Customer Service,Customer Service,0.828467
+21711,Service Outages and Maintenance,Billing and Payments,0.814204
+21748,Product Support,Customer Service,0.670524
+21750,Customer Service,Product Support,0.931855
+21752,IT Support,Product Support,0.826231
+21757,Customer Service,Sales and Pre-Sales,0.726455
+21770,Service Outages and Maintenance,Technical Support,0.808887
+21771,IT Support,Product Support,0.909799
+21778,Product Support,Customer Service,0.312075
+21795,Returns and Exchanges,Returns and Exchanges,0.998137
+21796,Returns and Exchanges,Returns and Exchanges,0.54273
+21811,Billing and Payments,Billing and Payments,0.999263
+21821,Service Outages and Maintenance,Technical Support,0.869515
+21847,Billing and Payments,Technical Support,0.95335
+21854,Product Support,Technical Support,0.976591
+21857,Technical Support,Technical Support,0.997663
+21898,Customer Service,Technical Support,0.444249
+21899,Technical Support,Technical Support,0.671004
+21913,Customer Service,Technical Support,0.842656
+21945,Product Support,Product Support,0.992642
+21948,Technical Support,Technical Support,0.998532
+21963,IT Support,IT Support,0.982912
+21974,Customer Service,Customer Service,0.506637
+21990,Technical Support,Technical Support,0.995547
+21991,Customer Service,Customer Service,0.795153
+21995,Technical Support,Technical Support,0.990509
+22025,Billing and Payments,Product Support,0.957007
+22033,Technical Support,Product Support,0.953529
+22045,Customer Service,Technical Support,0.430356
+22055,Technical Support,Technical Support,0.963364
+22075,Technical Support,Technical Support,0.990521
+22078,Technical Support,Technical Support,0.999033
+22116,Billing and Payments,Billing and Payments,0.999115
+22151,Product Support,Product Support,0.985493
+22166,Technical Support,IT Support,0.301759
+22172,IT Support,IT Support,0.984896
+22186,Technical Support,IT Support,0.535196
+22187,Product Support,Product Support,0.538443
+22203,Product Support,Product Support,0.935706
+22206,IT Support,Product Support,0.529869
+22243,Technical Support,IT Support,0.949322
+22251,Technical Support,Technical Support,0.948391
+22262,Billing and Payments,Billing and Payments,0.998623
+22270,Technical Support,Technical Support,0.430889
+22277,IT Support,IT Support,0.89961
+22292,Technical Support,Product Support,0.974019
+22308,Human Resources,Product Support,0.778739
+22318,Technical Support,Technical Support,0.98948
+22321,Technical Support,Technical Support,0.994178
+22326,Product Support,Returns and Exchanges,0.326712
+22336,Customer Service,Customer Service,0.551759
+22354,IT Support,Service Outages and Maintenance,0.428349
+22391,Technical Support,Technical Support,0.979441
+22413,General Inquiry,General Inquiry,0.673005
+22415,Product Support,Product Support,0.986165
+22416,IT Support,Billing and Payments,0.514827
+22441,Technical Support,Technical Support,0.962513
+22499,Product Support,Product Support,0.988146
+22501,Product Support,Product Support,0.993855
+22514,Technical Support,Technical Support,0.998843
+22515,Service Outages and Maintenance,Product Support,0.987189
+22533,Customer Service,Customer Service,0.925037
+22564,Service Outages and Maintenance,Service Outages and Maintenance,0.997897
+22569,Human Resources,Customer Service,0.619602
+22578,Technical Support,Technical Support,0.994536
+22590,Product Support,Technical Support,0.568597
+22591,Technical Support,Sales and Pre-Sales,0.318905
+22597,Customer Service,Technical Support,0.987038
+22600,Customer Service,Product Support,0.805592
+22614,Technical Support,Technical Support,0.661369
+22618,Product Support,Product Support,0.980521
+22623,Sales and Pre-Sales,Sales and Pre-Sales,0.836825
+22673,Technical Support,Customer Service,0.373351
+22675,Customer Service,IT Support,0.779105
+22676,IT Support,Product Support,0.586194
+22699,Billing and Payments,Billing and Payments,0.980767
+22701,Product Support,Technical Support,0.979242
+22705,Technical Support,Technical Support,0.954237
+22717,Returns and Exchanges,Technical Support,0.939753
+22728,IT Support,Technical Support,0.508236
+22733,Technical Support,Technical Support,0.520537
+22749,Returns and Exchanges,Returns and Exchanges,0.997802
+22751,Product Support,Technical Support,0.648845
+22789,Returns and Exchanges,Returns and Exchanges,0.9977
+22797,Product Support,Product Support,0.951211
+22817,Service Outages and Maintenance,Service Outages and Maintenance,0.998126
+22829,Product Support,Technical Support,0.399756
+22833,Technical Support,Technical Support,0.992204
+22834,IT Support,Technical Support,0.942037
+22843,Technical Support,Technical Support,0.986394
+22848,General Inquiry,Customer Service,0.95906
+22849,Technical Support,Technical Support,0.914721
+22859,Returns and Exchanges,Product Support,0.529085
+22868,Customer Service,IT Support,0.893342
+22874,Technical Support,Technical Support,0.916855
+22882,Technical Support,Technical Support,0.669564
+22888,IT Support,Technical Support,0.995107
+22911,Technical Support,Technical Support,0.414028
+22916,Billing and Payments,Billing and Payments,0.999315
+22917,Technical Support,Technical Support,0.972124
+22962,Product Support,Product Support,0.590856
+22971,Product Support,Product Support,0.813364
+23001,Service Outages and Maintenance,Service Outages and Maintenance,0.997234
+23005,Customer Service,Customer Service,0.982173
+23009,Customer Service,Product Support,0.863002
+23015,Technical Support,Product Support,0.700259
+23027,Product Support,IT Support,0.425293
+23075,Technical Support,Customer Service,0.580911
+23089,Customer Service,Product Support,0.8095
+23094,Technical Support,Technical Support,0.938537
+23098,Product Support,Technical Support,0.472807
+23104,Technical Support,Technical Support,0.99392
+23116,IT Support,IT Support,0.947606
+23130,IT Support,Technical Support,0.824946
+23160,IT Support,Technical Support,0.769957
+23168,Billing and Payments,Technical Support,0.93295
+23182,IT Support,IT Support,0.992219
+23191,Sales and Pre-Sales,IT Support,0.853857
+23203,Technical Support,Technical Support,0.967822
+23211,Technical Support,Technical Support,0.996954
+23230,Customer Service,Product Support,0.817546
+23235,Technical Support,Technical Support,0.981281
+23238,Returns and Exchanges,Returns and Exchanges,0.942423
+23270,Technical Support,IT Support,0.930445
+23271,Customer Service,Technical Support,0.526397
+23300,Product Support,Product Support,0.379202
+23310,IT Support,Technical Support,0.994846
+23326,Returns and Exchanges,Customer Service,0.956769
+23363,Product Support,Technical Support,0.649356
+23381,Technical Support,Technical Support,0.9921
+23385,Customer Service,IT Support,0.385336
+23389,IT Support,Technical Support,0.930096
+23392,Technical Support,Product Support,0.801111
+23399,Technical Support,Technical Support,0.538974
+23408,Billing and Payments,Billing and Payments,0.998772
+23418,Customer Service,Product Support,0.877871
+23421,Product Support,Technical Support,0.90474
+23424,Technical Support,Customer Service,0.846223
+23437,Customer Service,Product Support,0.848564
+23463,Product Support,Product Support,0.994935
+23493,Customer Service,Customer Service,0.891376
+23500,Technical Support,IT Support,0.610267
+23505,Human Resources,Billing and Payments,0.324911
+23509,Customer Service,Technical Support,0.483402
+23526,Technical Support,Technical Support,0.982928
+23532,Product Support,Technical Support,0.56924
+23535,Product Support,Sales and Pre-Sales,0.739115
+23540,Service Outages and Maintenance,Service Outages and Maintenance,0.652982
+23543,Technical Support,Customer Service,0.915056
+23561,Product Support,IT Support,0.62417
+23573,Technical Support,Technical Support,0.994512
+23576,Technical Support,Technical Support,0.998883
+23612,IT Support,IT Support,0.952426
+23614,Technical Support,Customer Service,0.485122
+23643,Billing and Payments,Billing and Payments,0.999353
+23655,Technical Support,IT Support,0.339161
+23681,Sales and Pre-Sales,Sales and Pre-Sales,0.947272
+23697,Technical Support,Technical Support,0.308331
+23703,Returns and Exchanges,Customer Service,0.678699
+23748,Customer Service,Product Support,0.704674
+23756,Technical Support,Technical Support,0.994408
+23766,IT Support,Product Support,0.491244
+23791,Technical Support,Technical Support,0.982597
+23794,IT Support,Technical Support,0.886437
+23819,Technical Support,Technical Support,0.834474
+23822,Technical Support,Technical Support,0.932668
+23832,Billing and Payments,Billing and Payments,0.583467
+23858,Service Outages and Maintenance,Service Outages and Maintenance,0.997546
+23860,Customer Service,Returns and Exchanges,0.611082
+23883,Customer Service,Product Support,0.655038
+23896,Product Support,Technical Support,0.891833
+23901,Billing and Payments,Billing and Payments,0.999235
+23911,Billing and Payments,Billing and Payments,0.999296
+23915,Customer Service,Technical Support,0.992112
+23918,Technical Support,Technical Support,0.996973
+23929,Product Support,Product Support,0.976974
+23949,Billing and Payments,Technical Support,0.975222
+23960,Service Outages and Maintenance,IT Support,0.979423
+23962,General Inquiry,Customer Service,0.939972
+23965,Billing and Payments,Billing and Payments,0.99885
+23972,Returns and Exchanges,Sales and Pre-Sales,0.451716
+23973,IT Support,Technical Support,0.989003
+24002,Technical Support,Technical Support,0.553721
+24017,IT Support,IT Support,0.978833
+24019,Product Support,Customer Service,0.748613
+24063,IT Support,Technical Support,0.99673
+24065,Product Support,Technical Support,0.579186
+24103,Billing and Payments,Billing and Payments,0.999096
+24105,Billing and Payments,Billing and Payments,0.998933
+24109,Technical Support,Technical Support,0.998237
+24120,Customer Service,Technical Support,0.516774
+24131,Product Support,Returns and Exchanges,0.579786
+24137,Technical Support,Product Support,0.546661
+24151,Technical Support,Technical Support,0.9912
+24152,Technical Support,Technical Support,0.994203
+24177,Customer Service,IT Support,0.701276
+24178,Service Outages and Maintenance,Service Outages and Maintenance,0.992228
+24186,Technical Support,Technical Support,0.978725
+24199,Technical Support,Technical Support,0.924103
+24201,Customer Service,Technical Support,0.994989
+24208,Customer Service,Customer Service,0.994254
+24210,Product Support,Product Support,0.982419
+24227,Billing and Payments,Billing and Payments,0.999019
+24233,IT Support,IT Support,0.922734
+24234,Technical Support,Product Support,0.575501
+24244,Customer Service,Product Support,0.959287
+24300,Customer Service,Product Support,0.993605
+24313,Technical Support,Technical Support,0.995207
+24324,Product Support,Technical Support,0.988449
+24336,IT Support,IT Support,0.980636
+24340,Technical Support,Customer Service,0.934067
+24350,Technical Support,Product Support,0.855991
+24359,Technical Support,Technical Support,0.998842
+24369,Product Support,Product Support,0.939613
+24380,Customer Service,Product Support,0.822843
+24390,Customer Service,Sales and Pre-Sales,0.374576
+24424,Technical Support,Technical Support,0.555618
+24426,Customer Service,Technical Support,0.975922
+24472,General Inquiry,Technical Support,0.785227
+24480,Customer Service,Technical Support,0.428071
+24483,Technical Support,Product Support,0.877547
+24488,Product Support,Product Support,0.506652
+24492,Technical Support,Technical Support,0.995429
+24496,Customer Service,Technical Support,0.88271
+24555,Product Support,Returns and Exchanges,0.764041
+24562,Customer Service,Technical Support,0.531546
+24572,Service Outages and Maintenance,Service Outages and Maintenance,0.831615
+24574,IT Support,IT Support,0.979681
+24582,Product Support,Product Support,0.972954
+24584,Customer Service,Customer Service,0.972615
+24612,Customer Service,Product Support,0.967156
+24628,Technical Support,Technical Support,0.990596
+24635,Customer Service,Technical Support,0.965226
+24638,Billing and Payments,Billing and Payments,0.999382
+24658,Product Support,Technical Support,0.84064
+24682,Technical Support,Technical Support,0.857742
+24688,Human Resources,Customer Service,0.587343
+24704,General Inquiry,General Inquiry,0.608163
+24735,Customer Service,Product Support,0.362585
+24742,IT Support,Technical Support,0.805301
+24744,Product Support,Product Support,0.787493
+24746,Technical Support,Customer Service,0.454649
+24753,Technical Support,Technical Support,0.960931
+24781,Returns and Exchanges,Returns and Exchanges,0.374483
+24792,Billing and Payments,Product Support,0.840561
+24794,Technical Support,Technical Support,0.997953
+24803,Technical Support,Technical Support,0.993952
+24810,Returns and Exchanges,Returns and Exchanges,0.990026
+24833,Product Support,Technical Support,0.835104
+24837,Technical Support,Technical Support,0.582944
+24843,Technical Support,Customer Service,0.863732
+24852,Product Support,Product Support,0.547867
+24866,Billing and Payments,Technical Support,0.93478
+24880,IT Support,Customer Service,0.677213
+24884,Technical Support,IT Support,0.688702
+24902,Customer Service,Technical Support,0.714422
+24906,Technical Support,Sales and Pre-Sales,0.854234
+24924,Billing and Payments,Billing and Payments,0.647327
+24941,Customer Service,Customer Service,0.904762
+24956,Technical Support,Technical Support,0.992702
+24970,Technical Support,IT Support,0.883605
+24988,Product Support,Product Support,0.824569
+24990,Product Support,Technical Support,0.357528
+25008,Product Support,Technical Support,0.526156
+25020,Product Support,Product Support,0.849756
+25026,Service Outages and Maintenance,Service Outages and Maintenance,0.943733
+25039,Product Support,Product Support,0.536248
+25043,Technical Support,Product Support,0.923194
+25047,Returns and Exchanges,Customer Service,0.92377
+25051,Customer Service,Returns and Exchanges,0.524293
+25054,Technical Support,Technical Support,0.994002
+25069,Technical Support,Technical Support,0.907603
+25080,Customer Service,Customer Service,0.980192
+25094,Billing and Payments,Technical Support,0.426809
+25105,Product Support,Product Support,0.956793
+25144,Billing and Payments,Customer Service,0.926183
+25147,Sales and Pre-Sales,Returns and Exchanges,0.769214
+25148,Product Support,Product Support,0.990995
+25162,Customer Service,Customer Service,0.984781
+25165,IT Support,IT Support,0.468158
+25191,Returns and Exchanges,Product Support,0.857738
+25195,Technical Support,Technical Support,0.921304
+25203,Technical Support,Technical Support,0.990638
+25230,Human Resources,Human Resources,0.996059
+25234,Product Support,Customer Service,0.626225
+25235,IT Support,IT Support,0.993137
+25239,IT Support,Product Support,0.868981
+25249,Customer Service,Technical Support,0.980964
+25258,Billing and Payments,Billing and Payments,0.999336
+25262,IT Support,Technical Support,0.955523
+25268,Product Support,Returns and Exchanges,0.942081
+25273,Customer Service,Sales and Pre-Sales,0.448687
+25288,Technical Support,Technical Support,0.99896
+25299,Product Support,Product Support,0.879723
+25304,General Inquiry,IT Support,0.623744
+25308,Technical Support,IT Support,0.586123
+25325,Customer Service,Customer Service,0.993929
+25365,Technical Support,Technical Support,0.637092
+25366,Technical Support,Product Support,0.807521
+25367,Technical Support,Product Support,0.393009
+25384,IT Support,Technical Support,0.712575
+25410,IT Support,IT Support,0.992038
+25416,Customer Service,Customer Service,0.967936
+25429,IT Support,IT Support,0.993982
+25441,Product Support,Technical Support,0.946274
+25454,Technical Support,Technical Support,0.912386
+25471,IT Support,Technical Support,0.842359
+25474,Customer Service,Technical Support,0.998808
+25480,Human Resources,Human Resources,0.420997
+25482,Billing and Payments,Billing and Payments,0.999079
+25484,Technical Support,Service Outages and Maintenance,0.995473
+25500,IT Support,Technical Support,0.982526
+25502,Product Support,Product Support,0.99662
+25514,Technical Support,Customer Service,0.859991
+25526,Product Support,Technical Support,0.533027
+25542,Service Outages and Maintenance,Product Support,0.990102
+25543,Billing and Payments,Billing and Payments,0.999375
+25555,Product Support,Product Support,0.913673
+25558,Product Support,Product Support,0.941738
+25607,Product Support,Product Support,0.830294
+25618,Technical Support,Technical Support,0.984836
+25625,Technical Support,Technical Support,0.813721
+25631,Technical Support,Technical Support,0.97769
+25651,Sales and Pre-Sales,Sales and Pre-Sales,0.570668
+25652,IT Support,IT Support,0.806201
+25668,Returns and Exchanges,Human Resources,0.553402
+25672,Customer Service,Customer Service,0.853098
+25681,IT Support,IT Support,0.521149
+25716,Technical Support,Technical Support,0.998651
+25727,Billing and Payments,Billing and Payments,0.998729
+25761,Sales and Pre-Sales,Product Support,0.98836
+25774,Technical Support,Technical Support,0.981879
+25788,Customer Service,Technical Support,0.996252
+25792,Customer Service,Product Support,0.503105
+25808,Billing and Payments,Billing and Payments,0.998848
+25813,Billing and Payments,Billing and Payments,0.998857
+25846,Sales and Pre-Sales,Customer Service,0.528512
+25848,Product Support,Product Support,0.988209
+25859,Technical Support,Technical Support,0.741226
+25863,Technical Support,Technical Support,0.828334
+25886,Technical Support,Technical Support,0.858848
+25891,Product Support,Product Support,0.909752
+25905,Technical Support,Product Support,0.960073
+25911,Technical Support,Product Support,0.643945
+25913,Product Support,Product Support,0.93857
+25949,Product Support,IT Support,0.989767
+25980,Sales and Pre-Sales,Customer Service,0.699295
+25992,Customer Service,IT Support,0.45137
+26002,Service Outages and Maintenance,Service Outages and Maintenance,0.593046
+26013,Technical Support,Technical Support,0.990155
+26069,Technical Support,Technical Support,0.992904
+26070,Service Outages and Maintenance,Service Outages and Maintenance,0.998045
+26090,Product Support,Product Support,0.843866
+26093,IT Support,Technical Support,0.739088
+26099,Service Outages and Maintenance,Service Outages and Maintenance,0.998059
+26143,Customer Service,Customer Service,0.987555
+26161,Sales and Pre-Sales,Sales and Pre-Sales,0.816146
+26188,Customer Service,Technical Support,0.810876
+26216,Product Support,Product Support,0.833611
+26241,Technical Support,Technical Support,0.998328
+26243,Customer Service,Returns and Exchanges,0.560627
+26259,IT Support,Product Support,0.869436
+26278,Product Support,Technical Support,0.981174
+26279,Billing and Payments,Billing and Payments,0.998224
+26280,Product Support,Technical Support,0.641531
+26315,Billing and Payments,Customer Service,0.324747
+26320,Product Support,IT Support,0.387216
+26327,Technical Support,Technical Support,0.781205
+26342,Technical Support,Technical Support,0.990478
+26348,Billing and Payments,Billing and Payments,0.999116
+26350,Product Support,IT Support,0.594786
+26360,Technical Support,IT Support,0.756945
+26371,Technical Support,Product Support,0.485651
+26380,Product Support,Product Support,0.517068
+26385,Product Support,Product Support,0.931436
+26387,Technical Support,Product Support,0.983402
+26418,Customer Service,Customer Service,0.993527
+26420,IT Support,IT Support,0.913649
+26421,Product Support,Product Support,0.995541
+26501,Technical Support,Technical Support,0.917551
+26509,Customer Service,Technical Support,0.982598
+26526,Product Support,Product Support,0.527353
+26539,Customer Service,Product Support,0.53322
+26551,IT Support,Technical Support,0.864857
+26556,Technical Support,Technical Support,0.993691
+26557,Billing and Payments,Billing and Payments,0.999308
+26562,Product Support,Product Support,0.980508
+26576,Technical Support,Technical Support,0.948833
+26595,Technical Support,Technical Support,0.996984
+26604,Customer Service,Customer Service,0.4365
+26639,Product Support,Product Support,0.871262
+26647,IT Support,IT Support,0.959539
+26652,Customer Service,Product Support,0.734588
+26666,IT Support,Product Support,0.922226
+26677,Product Support,Technical Support,0.840795
+26689,Customer Service,Billing and Payments,0.735834
+26694,Technical Support,Technical Support,0.998449
+26703,Billing and Payments,Billing and Payments,0.99937
+26761,Sales and Pre-Sales,Sales and Pre-Sales,0.483059
+26790,Technical Support,Customer Service,0.946867
+26802,Billing and Payments,Billing and Payments,0.998994
+26803,Customer Service,Product Support,0.701607
+26835,Technical Support,Technical Support,0.951828
+26861,Product Support,IT Support,0.705464
+26899,Technical Support,Technical Support,0.987167
+26910,Technical Support,Technical Support,0.608166
+26912,Billing and Payments,Technical Support,0.820598
+26932,Customer Service,Customer Service,0.963739
+26941,Customer Service,Customer Service,0.993303
+26944,Product Support,Product Support,0.992113
+26946,Customer Service,Product Support,0.440793
+26963,Returns and Exchanges,Technical Support,0.821898
+26965,Technical Support,Technical Support,0.993536
+26969,Customer Service,Technical Support,0.643591
+26975,Billing and Payments,Billing and Payments,0.998809
+27003,Billing and Payments,Billing and Payments,0.892698
+27034,Customer Service,Technical Support,0.777122
+27041,Sales and Pre-Sales,Technical Support,0.655295
+27042,Customer Service,Customer Service,0.978948
+27044,Billing and Payments,Billing and Payments,0.999211
+27055,Customer Service,Returns and Exchanges,0.811424
+27059,Sales and Pre-Sales,Customer Service,0.975976
+27072,Product Support,Product Support,0.982163
+27075,Returns and Exchanges,Technical Support,0.871164
+27129,Technical Support,Technical Support,0.998613
+27133,Technical Support,Product Support,0.989392
+27156,General Inquiry,General Inquiry,0.949287
+27181,Product Support,Product Support,0.985293
+27182,Product Support,Technical Support,0.445011
+27185,Product Support,Technical Support,0.994206
+27219,Billing and Payments,Billing and Payments,0.999208
+27234,Technical Support,Technical Support,0.983361
+27249,Technical Support,Product Support,0.858136
+27252,Technical Support,Technical Support,0.879491
+27256,Service Outages and Maintenance,Technical Support,0.991269
+27261,Customer Service,Customer Service,0.997289
+27295,Product Support,Technical Support,0.993782
+27300,Human Resources,Billing and Payments,0.529987
+27314,Returns and Exchanges,Returns and Exchanges,0.465038
+27321,Billing and Payments,Product Support,0.782494
+27333,Product Support,Technical Support,0.828477
+27335,Customer Service,Product Support,0.588406
+27343,Product Support,Product Support,0.861752
+27374,Technical Support,Technical Support,0.997797
+27408,Technical Support,Customer Service,0.696785
+27450,Technical Support,Technical Support,0.966665
+27462,Billing and Payments,Billing and Payments,0.892278
+27479,Technical Support,IT Support,0.947831
+27486,Technical Support,IT Support,0.760884
+27511,IT Support,IT Support,0.91432
+27519,Technical Support,Technical Support,0.980772
+27521,Billing and Payments,Technical Support,0.758438
+27540,Technical Support,Technical Support,0.941202
+27560,Technical Support,Technical Support,0.998534
+27574,Technical Support,Technical Support,0.684508
+27588,Returns and Exchanges,Product Support,0.351116
+27593,Product Support,Product Support,0.623765
+27594,Customer Service,Customer Service,0.945143
+27597,Technical Support,Technical Support,0.998851
+27605,Product Support,Sales and Pre-Sales,0.907502
+27652,Technical Support,Technical Support,0.978972
+27660,Technical Support,Technical Support,0.750958
+27662,Technical Support,Product Support,0.6876
+27664,Technical Support,Technical Support,0.991277
+27681,Returns and Exchanges,Returns and Exchanges,0.395087
+27684,Product Support,Product Support,0.993975
+27709,Product Support,Technical Support,0.578591
+27719,Product Support,Product Support,0.996555
+27725,Product Support,Product Support,0.828139
+27732,Billing and Payments,Billing and Payments,0.999191
+27747,Returns and Exchanges,Product Support,0.481189
+27749,Technical Support,IT Support,0.770289
+27754,Technical Support,Technical Support,0.83255
+27762,Product Support,Product Support,0.994578
+27773,Technical Support,Technical Support,0.915199
+27809,Product Support,Product Support,0.965054
+27816,Service Outages and Maintenance,IT Support,0.922855
+27866,Customer Service,Customer Service,0.4379
+27875,Product Support,Product Support,0.976127
+27893,Human Resources,Technical Support,0.260522
+27895,Customer Service,Customer Service,0.963219
+27902,Service Outages and Maintenance,IT Support,0.947972
+27923,Product Support,Technical Support,0.919821
+27939,Service Outages and Maintenance,Technical Support,0.735046
+27953,IT Support,IT Support,0.63559
+27964,Customer Service,Customer Service,0.659587
+27997,Customer Service,Customer Service,0.964998
+28008,Billing and Payments,Billing and Payments,0.99879
+28020,IT Support,Technical Support,0.970713
+28064,Product Support,Customer Service,0.861079
+28081,Technical Support,Technical Support,0.585647
+28097,Product Support,Returns and Exchanges,0.405517
+28104,Human Resources,Human Resources,0.97436
+28105,Product Support,Product Support,0.993822
+28112,Billing and Payments,Billing and Payments,0.99939
+28120,Product Support,Customer Service,0.652397
+28126,Technical Support,Customer Service,0.830804
+28186,Product Support,Technical Support,0.985987
+28192,IT Support,Technical Support,0.951954
+28202,Billing and Payments,Technical Support,0.587848
+28217,Billing and Payments,Billing and Payments,0.99933
+28221,Customer Service,Technical Support,0.882557
+28229,Billing and Payments,Technical Support,0.942607
+28234,Technical Support,Customer Service,0.655829
+28250,Customer Service,Customer Service,0.913746
+28276,Customer Service,Customer Service,0.8494
+28299,Billing and Payments,Billing and Payments,0.973421
+28313,Customer Service,Product Support,0.733597
+28323,Technical Support,Technical Support,0.998423
+28324,IT Support,Technical Support,0.703291
+28387,Customer Service,Customer Service,0.578109
+28416,Product Support,Customer Service,0.658502
+28417,Technical Support,IT Support,0.822015
+28426,Customer Service,Technical Support,0.985452
+28433,Product Support,Product Support,0.996751
+28438,Product Support,Technical Support,0.933711
+28460,Customer Service,Technical Support,0.997334
+28480,Service Outages and Maintenance,Service Outages and Maintenance,0.997837
+28485,IT Support,Product Support,0.934559
+28488,Technical Support,Technical Support,0.900182
+28514,Billing and Payments,Technical Support,0.407173
+28519,Service Outages and Maintenance,Service Outages and Maintenance,0.99792
+28527,Technical Support,Customer Service,0.629973
+28532,Customer Service,Customer Service,0.912696
+28533,Product Support,Product Support,0.997251
+28534,Customer Service,Product Support,0.928144
+28545,Technical Support,Product Support,0.973505
+28585,IT Support,IT Support,0.52993

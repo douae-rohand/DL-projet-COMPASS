@@ -1,0 +1,33 @@
+{
+  "run_name": "distilbert_queue_drop03",
+  "task_mode": "single",
+  "target": "queue",
+  "model_name": "distilbert-base-uncased",
+  "max_length": 128,
+  "padding": "dynamic",
+  "class_weight": "none",
+  "epochs_configured": 10,
+  "best_epoch": 10,
+  "batch_size": 16,
+  "lr": 3e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "dropout": 0.3,
+  "patience": 2,
+  "seed": 42,
+  "device": "cuda",
+  "fp16": true,
+  "n_train": 11436,
+  "n_val": 2451,
+  "total_time_s": 573.64,
+  "best_val_metrics": {
+    "accuracy": 0.577723,
+    "precision_macro": 0.594515,
+    "recall_macro": 0.528754,
+    "macro_f1": 0.554436,
+    "weighted_f1": 0.57707,
+    "loss": 2.376331
+  },
+  "checkpoint": "/content/compass/models/distilbert_queue_drop03.pt",
+  "val_predictions": "/content/compass/results/val_distilbert_queue_drop03.csv"
+}
