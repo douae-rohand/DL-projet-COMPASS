@@ -1,0 +1,33 @@
+{
+  "run_name": "distilbert_priority",
+  "task_mode": "single",
+  "target": "priority",
+  "model_name": "distilbert-base-uncased",
+  "max_length": 128,
+  "padding": "dynamic",
+  "class_weight": "none",
+  "epochs_configured": 10,
+  "best_epoch": 8,
+  "batch_size": 16,
+  "lr": 3e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "dropout": 0.2,
+  "patience": 2,
+  "seed": 42,
+  "device": "cuda",
+  "fp16": true,
+  "n_train": 11436,
+  "n_val": 2451,
+  "total_time_s": 541.7,
+  "best_val_metrics": {
+    "accuracy": 0.599755,
+    "precision_macro": 0.590554,
+    "recall_macro": 0.584047,
+    "macro_f1": 0.586908,
+    "weighted_f1": 0.599238,
+    "loss": 2.490731
+  },
+  "checkpoint": "/content/compass/models/distilbert_priority.pt",
+  "val_predictions": "/content/compass/results/val_distilbert_priority.csv"
+}
