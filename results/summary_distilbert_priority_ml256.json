@@ -1,0 +1,33 @@
+{
+  "run_name": "distilbert_priority_ml256",
+  "task_mode": "single",
+  "target": "priority",
+  "model_name": "distilbert-base-uncased",
+  "max_length": 256,
+  "padding": "dynamic",
+  "class_weight": "none",
+  "epochs_configured": 10,
+  "best_epoch": 9,
+  "batch_size": 16,
+  "lr": 3e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "dropout": 0.2,
+  "patience": 2,
+  "seed": 42,
+  "device": "cuda",
+  "fp16": true,
+  "n_train": 11436,
+  "n_val": 2451,
+  "total_time_s": 585.96,
+  "best_val_metrics": {
+    "accuracy": 0.613627,
+    "precision_macro": 0.610468,
+    "recall_macro": 0.588459,
+    "macro_f1": 0.595954,
+    "weighted_f1": 0.610899,
+    "loss": 2.703141
+  },
+  "checkpoint": "/content/compass/models/distilbert_priority_ml256.pt",
+  "val_predictions": "/content/compass/results/val_distilbert_priority_ml256.csv"
+}
