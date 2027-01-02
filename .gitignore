@@ -22,6 +22,9 @@ __pycache__/
 models/*
 !models/.gitkeep
 
+# Journaux d'application
+logs/
+
 # IDE / OS
 .vscode/
 .idea/
